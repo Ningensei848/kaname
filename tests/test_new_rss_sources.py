@@ -13,16 +13,19 @@ ROOT = Path(__file__).resolve().parents[1]
 CASES = ['microsoft-research', 'meta-engineering', 'apple-ml-research', 'cloudflare-security']
 
 
-@pytest.mark.parametrize('layout', [*CASES, 'apple-featured'])
+@pytest.mark.parametrize('layout', [*CASES, 'apple-featured', 'apple-default'])
 def test_body_and_figure_reach_model_without_navigation(harness, layout):
-    source_id = 'apple-ml-research' if layout == 'apple-featured' else layout
+    apple_post_article = layout in {'apple-featured', 'apple-default'}
+    source_id = 'apple-ml-research' if apple_post_article else layout
     app, sources = load_config(ROOT / 'config/app.yaml', ROOT / 'config/sources.yaml')
     source = next(s for s in sources if s.id == source_id)
     h = harness
     h.source.extract_main = source.extract_main
     h.source.content_selector = source.content_selector
-    fixture = 'apple_featured' if layout == 'apple-featured' else source_id.replace('-', '_')
+    fixture = 'apple_featured' if apple_post_article else source_id.replace('-', '_')
     raw = (ROOT / f'tests/fixtures/corpus/{fixture}.html').read_bytes()
+    if layout == 'apple-default':
+        raw = raw.replace(b'main-featured', b'main-default')
     raw = raw.replace(b'Navigation outside article', b'Navigation outside article ' * 1000)
     h.fetcher.pages['https://example.com/a'] = raw
     response = json.loads(h.sdk.text)
@@ -54,7 +57,7 @@ def test_missing_body_keeps_pending_without_generation(harness, source_id):
     h.source.content_selector = source.content_selector
     h.fetcher.pages['https://example.com/a'] = (
         b'<main><article class="card">Related posts</article>'
-        b'<div class="post-article">Related posts outside a featured main</div></main>')
+        b'<div class="post-article">Related posts outside the article layout</div></main>')
     report = h.pipeline.run()
     assert report.status == 'failed' and report.pending_after == 1
     assert not h.sdk.calls and not h.store.list('notes/')
