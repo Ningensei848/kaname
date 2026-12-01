@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "8c6ae1de271da78b1a3735c2015c348892db4f259456deaa8e5b8ea7b11af34d",
+  "dataset_digest": "288d9d283c43be828fccd9fa604e562ec8e7edc1d21cc37dd6ccb38e0dafea91",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -384,6 +384,18 @@
       "sha256": "eec4bae2e91a1bb92858493411fdbf4cbd16ff38f33093b1a83bdc3e94fe413f",
       "source_id": "microsoft-research",
       "title": "休眠ニューロンを書き換えてAIエージェントにバックドアを仕込む手法「Lazarus」をMicrosoftが発表"
+    },
+    {
+      "canonical_url": "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep",
+      "category": "ai-llm",
+      "id": "147420e23359d42d042514c62d7d423c5bd825fb930cf38a9ab69c460b200f9a",
+      "llm_input_truncated": false,
+      "path": "notes/147420e23359d42d042514c62d7d423c5bd825fb930cf38a9ab69c460b200f9a.md",
+      "processed_at": "2026-12-01T10:57:03.150074+00:00",
+      "published": "2026-11-11",
+      "sha256": "647afcf0a3838c142769283a94a24837a8b803d0c6e600786e98a4b9e8d5ffa1",
+      "source_id": "apple-ml-research",
+      "title": "マルチモーダルモデルは電気羊を想像するか？"
     },
     {
       "canonical_url": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/",
@@ -2546,6 +2558,18 @@
       "title": "エラーから学習する量子コンピュータに向けて"
     },
     {
+      "canonical_url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "category": "ai-llm",
+      "id": "858085ab8e57b69a7bb1221e16b4c844c8542673fdb4aadd5587f04bc811e76f",
+      "llm_input_truncated": false,
+      "path": "notes/858085ab8e57b69a7bb1221e16b4c844c8542673fdb4aadd5587f04bc811e76f.md",
+      "processed_at": "2026-12-01T10:57:07.393778+00:00",
+      "published": "2026-11-30",
+      "sha256": "4a0188ac7d5dee3c6f31734a609207fe2d7229e366c3032c9817986189d86d71",
+      "source_id": "google-research",
+      "title": "GenFocal：確率的機械学習による地域気候リスク評価の精度向上"
+    },
+    {
       "canonical_url": "https://github.blog/ai-and-ml/ai-is-rewriting-the-developer-career-ladder-heres-how-to-stand-out/",
       "category": "software-development",
       "id": "86bc1d25b9e78c2adb247b7a6b40b4256e2ae0f4c191dd2c453432f5360fb41b",
@@ -3060,6 +3084,18 @@
       "sha256": "3c357022853e81b65e611b285f2a5972c40e04cfcbaf2576dced40e8df792b28",
       "source_id": "google-research",
       "title": "リタイアしたスマートフォンを活用した低炭素コンピューティングプラットフォーム"
+    },
+    {
+      "canonical_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "category": "ai-llm",
+      "id": "9c3efdea555f472b268995372ba23e5d1927bda9f6b20a38c65676e276e0dfb8",
+      "llm_input_truncated": false,
+      "path": "notes/9c3efdea555f472b268995372ba23e5d1927bda9f6b20a38c65676e276e0dfb8.md",
+      "processed_at": "2026-12-01T10:57:12.344556+00:00",
+      "published": "2026-11-30",
+      "sha256": "3b4addac78b916659f94f451102a0a1c4b61708aef3d7fb92e35262ff5340d03",
+      "source_id": "microsoft-research",
+      "title": "AIモデルの忘却性能を検証する：機械アンラーニングの評価における課題と敵対的プロンプティングの影響"
     },
     {
       "canonical_url": "https://github.blog/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app/",
@@ -4106,6 +4142,18 @@
       "title": "Google DeepMind、英国政府とのパートナーシップを強化しAI時代における繁栄と安全性を支援"
     },
     {
+      "canonical_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "category": "ai-llm",
+      "id": "d5e50bcda6fd19cced75e35aaf91bb837960977e22598ddc04e502d0db90d803",
+      "llm_input_truncated": true,
+      "path": "notes/d5e50bcda6fd19cced75e35aaf91bb837960977e22598ddc04e502d0db90d803.md",
+      "processed_at": "2026-12-01T10:56:53.926898+00:00",
+      "published": "2026-11-30",
+      "sha256": "f1c04446689e59be2d656fc6d48c775d2e06cb8a30d048e63d29b732f3217f78",
+      "source_id": "github-blog",
+      "title": "GitHub Copilotのコードレビューの内側：複数のエージェントで盲点を減らす仕組み"
+    },
+    {
       "canonical_url": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
       "category": "cybersecurity",
       "id": "d6446f4bdb9a91955c6ba445cf2dde9ab021cc915af314e656ef2853df3fcd59",
@@ -4320,6 +4368,18 @@
       "sha256": "09f440a276d87ab39085437a62f0b3aae9a33fdae662ebab8ee7b39d265367c0",
       "source_id": "google-deepmind",
       "title": "Gemini 4 Argon: 困難な課題を解決するために構築されたGoogle DeepMindの最新フロンティアモデル"
+    },
+    {
+      "canonical_url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "category": "cybersecurity",
+      "id": "e23f85ef7db0ee8c117940012be4bd0c172544864aaf8c384d46273343f9d021",
+      "llm_input_truncated": true,
+      "path": "notes/e23f85ef7db0ee8c117940012be4bd0c172544864aaf8c384d46273343f9d021.md",
+      "processed_at": "2026-12-01T10:56:58.931617+00:00",
+      "published": "2026-11-30",
+      "sha256": "c4a74d3d451d93fa6bdd7582fca47205ddcef081f5772c33c0ab1018a1e09319",
+      "source_id": "github-blog",
+      "title": "プライベートな脆弱性報告がGitHubにおけるオープンソースセキュリティを変革中"
     },
     {
       "canonical_url": "https://research.google/blog/seeing-beyond-bmi-estimating-cardiometabolic-risk-with-smartphone-imagery/",
