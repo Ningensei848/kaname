@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "288d9d283c43be828fccd9fa604e562ec8e7edc1d21cc37dd6ccb38e0dafea91",
+  "dataset_digest": "22efef5837eb981a7050cedfd250d4cf18610e111750c24edc95be1fb3b853ab",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -758,6 +758,18 @@
       "title": "気候変動に対応する、より強靭な農作物のエンジニアリング"
     },
     {
+      "canonical_url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "category": "cybersecurity",
+      "id": "23a555617d8b0ebac35196b590455401d6fefb9a853054ca1c21875ae41fcee3",
+      "llm_input_truncated": true,
+      "path": "notes/23a555617d8b0ebac35196b590455401d6fefb9a853054ca1c21875ae41fcee3.md",
+      "processed_at": "2026-12-02T17:31:28.419972+00:00",
+      "published": "2026-11-30",
+      "sha256": "723739d3f45afbfc42f37b59189c1bda2e7e20d94ffc411a8c9f69624a91b7c6",
+      "source_id": "github-blog",
+      "title": "GitHubのプライベート脆弱性報告（PVR）がオープンソースセキュリティを変革する動向"
+    },
+    {
       "canonical_url": "https://blog.cloudflare.com/ddos-threat-report-2026-q3/",
       "category": "cybersecurity",
       "id": "23b3fb33e561b05578e0bdf178e40b12bd58e806f6e90c116a0d2acab88b4930",
@@ -1116,6 +1128,18 @@
       "sha256": "8edf4da53c0c1b3aace7b28bf79d5630bfa821093445883fb5d10336b26b387b",
       "source_id": "google-research",
       "title": "AI補助超音波を活用した妊産婦ケアの拡張に関するGoogle Researchの取り組み"
+    },
+    {
+      "canonical_url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "category": "software-development",
+      "id": "35805889c2c1ba31ce50f01d43c352838028b4cbe20e6196e713da71b09d89cb",
+      "llm_input_truncated": true,
+      "path": "notes/35805889c2c1ba31ce50f01d43c352838028b4cbe20e6196e713da71b09d89cb.md",
+      "processed_at": "2026-12-02T17:30:59.988129+00:00",
+      "published": "2026-11-17",
+      "sha256": "74091ff41cc6424919445dc0b81abf685ad7aeebebefceb00c9665c52977a316",
+      "source_id": "github-blog",
+      "title": "複数デバイス間でセッションを継続する「Agent Host Protocol」の構築"
     },
     {
       "canonical_url": "https://github.blog/engineering/architecture-optimization/building-git-infrastructure-for-agent-scale-development/",
@@ -1478,6 +1502,18 @@
       "title": "Metaが発表した世界初のペタビット級大西洋横断海底ケーブル「Petal」"
     },
     {
+      "canonical_url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "category": "cybersecurity",
+      "id": "4e3f15b330ef7ef24d78585b6edae3dc7c16e45427ed93a8fd22a25aad3a5f35",
+      "llm_input_truncated": true,
+      "path": "notes/4e3f15b330ef7ef24d78585b6edae3dc7c16e45427ed93a8fd22a25aad3a5f35.md",
+      "processed_at": "2026-12-02T17:31:18.930094+00:00",
+      "published": "2026-11-17",
+      "sha256": "6a4fe82ffdb339423e3a5f24e7cd0fbccdb11c744feacc159e479def2251a3df",
+      "source_id": "github-blog",
+      "title": "オープンソースのメンテナーには追加のAIバグレポートではなく修正が必要である"
+    },
+    {
       "canonical_url": "https://deepmind.google/blog/gemini-robotics-er-1-6/",
       "category": "ai-llm",
       "id": "4f2acd1f0e88b4eefa85d4010f018cf2166335fc9d99dd1ff02b14ac2f15b2d3",
@@ -1548,6 +1584,18 @@
       "sha256": "9b5d10b8896f00f57f6d9abff7493f413afc5438d588b182952d8b95a7a2e4fc",
       "source_id": "google-research",
       "title": "大規模言語モデル（LLM）にベイズ的な推論を教える"
+    },
+    {
+      "canonical_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "category": "ai-llm",
+      "id": "54818fa4067e0031b25b6781a050d1253566cdb0fede7421aa0a92055c8dc82e",
+      "llm_input_truncated": false,
+      "path": "notes/54818fa4067e0031b25b6781a050d1253566cdb0fede7421aa0a92055c8dc82e.md",
+      "processed_at": "2026-12-02T17:31:48.678731+00:00",
+      "published": "2026-12-01",
+      "sha256": "46efd411eb7d168e6d28e0a4ffbb25d3915b30b31a063a5a8981de8ba893582a",
+      "source_id": "google-deepmind",
+      "title": "Google Antigravityの科学文献向けエージェント機能：正確なデータキュレーションと引用検証"
     },
     {
       "canonical_url": "https://research.google/blog/forecasting-the-future-of-forests-with-ai-from-counting-losses-to-predicting-risk/",
@@ -1994,6 +2042,18 @@
       "title": "開発者はより効率的なソフトウェアを求めている：1,000人以上のGitHubユーザーの調査から判明したニーズ"
     },
     {
+      "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+      "category": "ai-llm",
+      "id": "6db57b7726f5dc0c6bfb045661f34ea88e46b21a851bee432457788f9092c9cc",
+      "llm_input_truncated": true,
+      "path": "notes/6db57b7726f5dc0c6bfb045661f34ea88e46b21a851bee432457788f9092c9cc.md",
+      "processed_at": "2026-12-02T17:30:45.421257+00:00",
+      "published": "2026-11-12",
+      "sha256": "61db9f708a920d75e05ea275cb12e56771dd0473f069757297d0ebc7c14b2c23",
+      "source_id": "github-blog",
+      "title": "一度作ればどのエージェントでも動作する：エージェントスキルの実践ガイド"
+    },
+    {
       "canonical_url": "https://engineering.fb.com/2026/08/12/security/how-were-building-scam-alert-whatsapp/",
       "category": "cybersecurity",
       "id": "6f20218859cdde597c8549661db5d62fa73982661e915cd1d6a58c37fa674c4b",
@@ -2294,6 +2354,18 @@
       "title": "GHARP: 大規模再構築事前学習に基づくリアルタイムガウシアン頭部アニメーション"
     },
     {
+      "canonical_url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "category": "ai-llm",
+      "id": "7d3c04a3ccecc18e19aff18634c5a5a15fadb7a13be26a94ccfd8e6de083fc91",
+      "llm_input_truncated": true,
+      "path": "notes/7d3c04a3ccecc18e19aff18634c5a5a15fadb7a13be26a94ccfd8e6de083fc91.md",
+      "processed_at": "2026-12-02T17:31:04.855016+00:00",
+      "published": "2026-11-25",
+      "sha256": "0c17f4247efcc9cb4830a6b6fd08c52c738dc8f09ccc5560a10f4fa3cd7d98a4",
+      "source_id": "github-blog",
+      "title": "AI時代のプログラミングにおける遊び心と実験の重要性"
+    },
+    {
       "canonical_url": "https://research.google/blog/toward-provably-private-insights-into-ai-use/",
       "category": "cybersecurity",
       "id": "7d6ff350c6fe84317f88374360bd71637d004069a1ae1c765adc3f8415887035",
@@ -2330,6 +2402,18 @@
       "title": "Mass Spec Skills for Google Antigravity：タンデム質量スペクトルから分子構造を同定するAIエージェント"
     },
     {
+      "canonical_url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "category": "cloud",
+      "id": "7d7f32c2bbf169d7869f3633e67b3a0c683c706c5dd0b50bc9c31161c9160de3",
+      "llm_input_truncated": false,
+      "path": "notes/7d7f32c2bbf169d7869f3633e67b3a0c683c706c5dd0b50bc9c31161c9160de3.md",
+      "processed_at": "2026-12-02T17:30:37.163661+00:00",
+      "published": "2026-12-02",
+      "sha256": "18327b56d4fa5efe8148a3e9fc839731e0f023128e0ab1f4e29be3fc6522eed4",
+      "source_id": "cloudflare-security",
+      "title": "VarlockがCloudflareに参加し、環境変数とシークレット管理のオープン標準を推進"
+    },
+    {
       "canonical_url": "https://machinelearning.apple.com/research/limits-confidence-diffusion",
       "category": "ai-llm",
       "id": "7e07059f8c4793a917100d13daf22f1afed149548e144b3c36d885469abe1ed6",
@@ -2364,6 +2448,18 @@
       "sha256": "99c5f7a43dfe280ef94d89b54a4606ccc7432213b380a54cc226a68f4a716ff3",
       "source_id": "google-deepmind",
       "title": "AI時代のマウスポインターの再構想"
+    },
+    {
+      "canonical_url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "category": "software-development",
+      "id": "7ecdeba2e5dd7b4b62affb5ba9720f1bd4ed0c62b78d42a9bc9aa69170d2a543",
+      "llm_input_truncated": true,
+      "path": "notes/7ecdeba2e5dd7b4b62affb5ba9720f1bd4ed0c62b78d42a9bc9aa69170d2a543.md",
+      "processed_at": "2026-12-02T17:31:23.585624+00:00",
+      "published": "2026-11-19",
+      "sha256": "77067a5c112052932326b9f37f25db968874deef7fe894d66ea5e1d803ae82f8",
+      "source_id": "github-blog",
+      "title": "オープンソースの未来：新プロジェクト「Replica」と「Open Source Accessibility Framework」の発表"
     },
     {
       "canonical_url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
@@ -2700,6 +2796,18 @@
       "sha256": "1eb7ec9a1ea20e5673835b89a3b16861a8a0f9d29faca5fdaf45b06333b52c15",
       "source_id": "github-blog",
       "title": "GitHubの新Gitストレージアーキテクチャの内部構造"
+    },
+    {
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "category": "ai-llm",
+      "id": "8b752684cfa0d5eeef98a5fa2a68d4f40443c91dfa7181c251290a664b0f0d1a",
+      "llm_input_truncated": false,
+      "path": "notes/8b752684cfa0d5eeef98a5fa2a68d4f40443c91dfa7181c251290a664b0f0d1a.md",
+      "processed_at": "2026-12-02T17:31:42.885853+00:00",
+      "published": "2026-11-18",
+      "sha256": "ac41471277765e9f6b4a683691b476ca41f5bda3b86ca7aa0177a4d7d4f62f42",
+      "source_id": "google-deepmind",
+      "title": "Google DeepMind、「Gemini 4 Live」および「Gemini 4 Live Translate」を発表"
     },
     {
       "canonical_url": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/",
@@ -3120,6 +3228,18 @@
       "sha256": "d084ff60751fdb3b4da4124ba3ed4f5084fb5f6542e695fa0f7aa857712e058c",
       "source_id": "google-research",
       "title": "Google Researchが発表したTransformerの残差接続をスーパーチャージする「DeepCrossAttention」"
+    },
+    {
+      "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "category": "software-development",
+      "id": "9d347289bf0e5ca3836cc1ad1c1cace84c0c1ada54e56c71a09e7eaa393e20e3",
+      "llm_input_truncated": true,
+      "path": "notes/9d347289bf0e5ca3836cc1ad1c1cace84c0c1ada54e56c71a09e7eaa393e20e3.md",
+      "processed_at": "2026-12-02T17:30:50.271192+00:00",
+      "published": "2026-11-25",
+      "sha256": "331445814c7b5dbd11941a57c5f8663db2b2cd9528e135c0a86abb7e6baa2aca",
+      "source_id": "github-blog",
+      "title": "アプリケーション近代化において次に取るべき安全なステップを選択する方法"
     },
     {
       "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/",
@@ -3588,6 +3708,18 @@
       "sha256": "26b9deb6bf52492a6c81f5d6ecedc27e965dd90cc2818fe14323d9e83acd8df2",
       "source_id": "google-deepmind",
       "title": "Google DeepMind、生体機能の維持とバイオセキュリティ強化を両立するAI生成タンパク質向け電子透かし技術「SynthID Bio」を発表"
+    },
+    {
+      "canonical_url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+      "category": "cloud",
+      "id": "b623dc965848d7e2e5fd546e0d86af23c0b2ed9c60d85c664c2ee2276ba0c075",
+      "llm_input_truncated": true,
+      "path": "notes/b623dc965848d7e2e5fd546e0d86af23c0b2ed9c60d85c664c2ee2276ba0c075.md",
+      "processed_at": "2026-12-02T17:31:09.595208+00:00",
+      "published": "2026-11-13",
+      "sha256": "d5ab131f36b17008acdb3f4c0936eadc00ffec8b77af6c196f86d9ce7645e9b8",
+      "source_id": "github-blog",
+      "title": "GitHub 2026年10月可用性レポート"
     },
     {
       "canonical_url": "https://research.google/blog/accelerating-the-magic-cycle-of-research-breakthroughs-and-real-world-applications/",
@@ -4310,6 +4442,18 @@
       "title": "AIエージェントとウェブサイトの関係性：セキュリティと信頼の課題"
     },
     {
+      "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "category": "ai-llm",
+      "id": "de81704ebbff0ad3c3a3b2bbc6e5c8a4f1c3caec1f62638979faa6eded1c5f7b",
+      "llm_input_truncated": true,
+      "path": "notes/de81704ebbff0ad3c3a3b2bbc6e5c8a4f1c3caec1f62638979faa6eded1c5f7b.md",
+      "processed_at": "2026-12-02T17:30:55.781708+00:00",
+      "published": "2026-11-30",
+      "sha256": "f081bb75816eafcd7048603aab7bb0d916d3d75a5443e66c1e16ba043797d073",
+      "source_id": "github-blog",
+      "title": "GitHub Copilotのコードレビュー：複数のAIエージェントによる見落とし防止と精度向上"
+    },
+    {
       "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-text-to-speech/",
       "category": "ai-llm",
       "id": "de8ab1f8596dc0b03f8a26e5ccd8beb279979c6b6b5e02d48d557fe2692c8401",
@@ -4358,6 +4502,18 @@
       "title": "Agile Deliberation：AIが人間の主観的な「グレーゾーン」の定義を支援する仕組み"
     },
     {
+      "canonical_url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "category": "other",
+      "id": "e18fad39b403b6faad30761907d153c80021450b80fe47c833f1bb9f2e8fa6ba",
+      "llm_input_truncated": true,
+      "path": "notes/e18fad39b403b6faad30761907d153c80021450b80fe47c833f1bb9f2e8fa6ba.md",
+      "processed_at": "2026-12-02T17:31:14.526585+00:00",
+      "published": "2026-11-24",
+      "sha256": "f69a2687198e1f185bb823530c16778b3b37d17a0e677a5ec7505302de1df3a9",
+      "source_id": "github-blog",
+      "title": "開発者へのギフト選びガイド：GitHub公式ショップのおすすめアイテム"
+    },
+    {
       "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
       "category": "ai-llm",
       "id": "e239a0415a5e7e87a30599d613bd44962b72f44a2b5f1195f4cbe61b34fd1db0",
@@ -4392,6 +4548,18 @@
       "sha256": "cf94ff696edbaa388239a81ceab95d8fb6044f28614829484286a3e2087f58a7",
       "source_id": "google-research",
       "title": "BMIを超えて：スマートフォン画像による心血管代謝リスクの推定"
+    },
+    {
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "category": "ai-llm",
+      "id": "e39294098fc9b35754f6a967e58d7b94dcf588cb8723af3d55e7bb092e9c0256",
+      "llm_input_truncated": false,
+      "path": "notes/e39294098fc9b35754f6a967e58d7b94dcf588cb8723af3d55e7bb092e9c0256.md",
+      "processed_at": "2026-12-02T17:31:35.976215+00:00",
+      "published": "2026-12-01",
+      "sha256": "1fc300cf1ed348757ae35151561a41eaf1100d2ce27dd89107c61af0924b2532",
+      "source_id": "google-deepmind",
+      "title": "CellGemma：がん研究を加速させる細胞応答予測オープンモデル"
     },
     {
       "canonical_url": "https://engineering.fb.com/2026/10/15/production-engineering/2026-world-cup-record-traffic-reliability-at-scale/",
