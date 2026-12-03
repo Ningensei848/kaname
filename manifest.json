@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "22efef5837eb981a7050cedfd250d4cf18610e111750c24edc95be1fb3b853ab",
+  "dataset_digest": "fd59428ae1c4bee68b9bc26b2aa26d29d5870aa204efc5c9f65ce332cf09d794",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -276,6 +276,18 @@
       "sha256": "a2acbc9c7607534c85a4344508ddec0e30b32f3786c26614b8820e1865eb32da",
       "source_id": "google-deepmind",
       "title": "Google DeepMind、サイクロン予測で画期的な精度向上を実現したAIモデル「WeatherNext」をオープンソース化"
+    },
+    {
+      "canonical_url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+      "category": "ai-llm",
+      "id": "0e43314eb0975e24c89eda195061dfbe3a189243d4a9eaccff2483f18f9700be",
+      "llm_input_truncated": false,
+      "path": "notes/0e43314eb0975e24c89eda195061dfbe3a189243d4a9eaccff2483f18f9700be.md",
+      "processed_at": "2026-12-03T21:36:18.373812+00:00",
+      "published": "2026-12-03",
+      "sha256": "28046af8aab9cc33cfc4057fa456fbf495061a59984e20269da51afa496d9da6",
+      "source_id": "apple-ml-research",
+      "title": "FastFrames: インラクティブな遅延を実現する動画生成モデル"
     },
     {
       "canonical_url": "https://github.blog/developer-skills/career-growth/hack-the-world-why-hackathons-are-still-the-best-place-to-learn-to-build/",
@@ -1070,6 +1082,18 @@
       "title": "推論が大規模言語モデルのパラメトリック知識を引き出すメカニズムに関する研究"
     },
     {
+      "canonical_url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+      "category": "ai-llm",
+      "id": "338078ba6b9b21d7f584d4f09932017d42d84d2296e1bbc6dff852c1aba2a92a",
+      "llm_input_truncated": false,
+      "path": "notes/338078ba6b9b21d7f584d4f09932017d42d84d2296e1bbc6dff852c1aba2a92a.md",
+      "processed_at": "2026-12-03T21:36:23.070308+00:00",
+      "published": "2026-12-03",
+      "sha256": "9b2a8cb438c746db6b75611f2025ee4c60ff9b4ba7549cc3695fe177f2277875",
+      "source_id": "apple-ml-research",
+      "title": "HyperTransport: テキスト画像生成モデルのための償却型条件付け手法"
+    },
+    {
       "canonical_url": "https://research.google/blog/advancing-amie-towards-expert-level-audio-visual-clinical-consultations/",
       "category": "ai-llm",
       "id": "33e7191d6a66c8028781f9a738d0f85a7f3c9fa4692fa1c0097eaa57ac9d2b3a",
@@ -1164,6 +1188,18 @@
       "sha256": "72d28383be6128bcc245cdb090d8020501b7af6da265177a4b1e77995dbe0474",
       "source_id": "apple-ml-research",
       "title": "Depth Pro 2：鮮明かつ時間的に一貫性のある単眼メトリック深度推定"
+    },
+    {
+      "canonical_url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "category": "cybersecurity",
+      "id": "37e4959a54bf6fa55e94e7e4eccff9c4751326455e296227e05153f3a0a1455c",
+      "llm_input_truncated": false,
+      "path": "notes/37e4959a54bf6fa55e94e7e4eccff9c4751326455e296227e05153f3a0a1455c.md",
+      "processed_at": "2026-12-03T21:35:51.140716+00:00",
+      "published": "2026-12-03",
+      "sha256": "6890dce79ba9032f9cffb12a85b1ca1819bfdfb9b3aabe571768f1d9bfc5b39f",
+      "source_id": "cloudflare-security",
+      "title": "Cloudflare、完全なポスト量子移行を2027年に前倒しへ"
     },
     {
       "canonical_url": "https://research.google/blog/building-better-ai-benchmarks-how-many-raters-are-enough/",
@@ -2810,6 +2846,18 @@
       "title": "Google DeepMind、「Gemini 4 Live」および「Gemini 4 Live Translate」を発表"
     },
     {
+      "canonical_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "category": "cybersecurity",
+      "id": "8b7c2e80967fe3d5cfe82475818a2ec29e6c82ffb8099d7103d29dd86640bec6",
+      "llm_input_truncated": true,
+      "path": "notes/8b7c2e80967fe3d5cfe82475818a2ec29e6c82ffb8099d7103d29dd86640bec6.md",
+      "processed_at": "2026-12-03T21:35:55.956242+00:00",
+      "published": "2026-12-02",
+      "sha256": "10946ad00cba72b8f472d97e03b102091cadfdf5b507cd3e23ba078cd911b3c8",
+      "source_id": "github-blog",
+      "title": "AIがコードを大量生成する時代における安全な開発手法"
+    },
+    {
       "canonical_url": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/",
       "category": "ai-llm",
       "id": "8ba9c506a10c67f308c64a9efc1d4db90a19509114e32f3ba6916a9122f569db",
@@ -3398,6 +3446,18 @@
       "title": "GitHub可用性レポート：2026年9月"
     },
     {
+      "canonical_url": "https://machinelearning.apple.com/research/optimal-hypothesis-selection",
+      "category": "ai-llm",
+      "id": "a7b922905a17c93e6a6b28aae8a6b4588f16c63adfec34456f7bd99f422169b7",
+      "llm_input_truncated": false,
+      "path": "notes/a7b922905a17c93e6a6b28aae8a6b4588f16c63adfec34456f7bd99f422169b7.md",
+      "processed_at": "2026-12-03T21:36:27.766539+00:00",
+      "published": "2026-12-03",
+      "sha256": "2671b6ab289e32e6d5b535f538193a42e2c6deb9a7fa2b72ae6b1cc324be4cd8",
+      "source_id": "apple-ml-research",
+      "title": "統計的に最適でほぼ線形時間な仮説選択"
+    },
+    {
       "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-audio-model-updates/",
       "category": "ai-llm",
       "id": "a9626ff9b3612a77d379853ebdf135695481a3f91a7cd684c368778d399864eb",
@@ -3722,6 +3782,18 @@
       "title": "GitHub 2026年10月可用性レポート"
     },
     {
+      "canonical_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "category": "ai-llm",
+      "id": "b628561351dd1b91f7fd856c1d20fb6c37d1f05af45cfccde64c5d5eb2ca9212",
+      "llm_input_truncated": false,
+      "path": "notes/b628561351dd1b91f7fd856c1d20fb6c37d1f05af45cfccde64c5d5eb2ca9212.md",
+      "processed_at": "2026-12-03T21:36:37.856509+00:00",
+      "published": "2026-12-03",
+      "sha256": "3d0dc472fa6d34130cd0f3dee41904fbbacf9a8d9ef8308ac476844df8d67ba7",
+      "source_id": "google-research",
+      "title": "MedGemma 2の一般提供開始：ヘルスケアAI開発者向けの最新オープンモデル"
+    },
+    {
       "canonical_url": "https://research.google/blog/accelerating-the-magic-cycle-of-research-breakthroughs-and-real-world-applications/",
       "category": "ai-llm",
       "id": "b70df63d418d3c793deaf23ffea9eb59d29e7574d3f744e132090fe3ec1f6c34",
@@ -4010,6 +4082,18 @@
       "title": "Diffusion ControllerによるAI画像生成の統合と簡素化の仕組み"
     },
     {
+      "canonical_url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
+      "category": "ai-llm",
+      "id": "c77ff19d36a734db0be92fb414b14d1d52e16b51f036c48dc4af78f84a41eb24",
+      "llm_input_truncated": false,
+      "path": "notes/c77ff19d36a734db0be92fb414b14d1d52e16b51f036c48dc4af78f84a41eb24.md",
+      "processed_at": "2026-12-03T21:36:13.201331+00:00",
+      "published": "2026-11-30",
+      "sha256": "75ee479b933d4cd2f9842d25fe56c9acbd1f42fb4b63251f9cbfd17954740a89",
+      "source_id": "apple-ml-research",
+      "title": "小規模言語モデルの事前学習における構造化プルーニングの効率性について"
+    },
+    {
       "canonical_url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
       "category": "cybersecurity",
       "id": "c8140b491e110d44ce34936415fc6f112a81cacf8282ec9b4649ac2e4f1038e4",
@@ -4032,6 +4116,18 @@
       "sha256": "39e303b7dae52b8713696012810bfdbf45cc7a1800ce833119e2e879411a3dbb",
       "source_id": "google-deepmind",
       "title": "AGIに向けた進捗測定：認知フレームワークの提案とKaggleハッカソンの開催"
+    },
+    {
+      "canonical_url": "https://machinelearning.apple.com/research/tide-token-embedding",
+      "category": "ai-llm",
+      "id": "c8d3b5fefc414e096ad38bad43e4ce2b2c374ae07946b8cbea0084d06d476cc1",
+      "llm_input_truncated": false,
+      "path": "notes/c8d3b5fefc414e096ad38bad43e4ce2b2c374ae07946b8cbea0084d06d476cc1.md",
+      "processed_at": "2026-12-03T21:36:32.694314+00:00",
+      "published": "2026-11-11",
+      "sha256": "9dd7553aa4157d400d8ad409346e3ebfdff45cc3c509d24b056622f9a5b700f4",
+      "source_id": "apple-ml-research",
+      "title": "TIDE: すべての層が文脈下のトークンを認識する"
     },
     {
       "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/lyria-3-pro/",
@@ -4332,6 +4428,18 @@
       "sha256": "261d6fc8ed2d91559c2c929ff654f26f4e2f0067bd9cdd0ceae8f64b404b8170",
       "source_id": "google-deepmind",
       "title": "Google DeepMindが「AlphaGenome 2」を発表：細胞がDNAを読み解く仕組みを予測し疾患理解を促進"
+    },
+    {
+      "canonical_url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+      "category": "cybersecurity",
+      "id": "d9354570e63c57e32507cf08a07db5b40d571a6a7fd603e68f48f916327c211b",
+      "llm_input_truncated": true,
+      "path": "notes/d9354570e63c57e32507cf08a07db5b40d571a6a7fd603e68f48f916327c211b.md",
+      "processed_at": "2026-12-03T21:36:07.738361+00:00",
+      "published": "2026-12-02",
+      "sha256": "d27f7818d5b949ef4709680b69cbe7c3b0015878ce4bf2ef770b13bd3c918aa1",
+      "source_id": "meta-engineering",
+      "title": "MetaがAIを活用してAEGIS-128L暗号の安全性評価と暗号解析の境界を拡張"
     },
     {
       "canonical_url": "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond/",
