@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "fd59428ae1c4bee68b9bc26b2aa26d29d5870aa204efc5c9f65ce332cf09d794",
+  "dataset_digest": "313163907ed36646a8e5e9f6d6a0aee217364206d4e2a4aa9ffd447c6d43173f",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -732,6 +732,18 @@
       "sha256": "cab3ce2f6fd585aa864334118ad7295f89459374c69ef06c5918d2ff684eba84",
       "source_id": "cloudflare-security",
       "title": "全ユーザー向けセルフマネージドOAuthの提供開始とCloudflareのOAuthエンジンのアップグレード"
+    },
+    {
+      "canonical_url": "https://machinelearning.apple.com/research/informative-point-selection",
+      "category": "ai-llm",
+      "id": "2301407961ec31a952f5298a5631013c5e31e8c305908f8d1817df30027d2609",
+      "llm_input_truncated": false,
+      "path": "notes/2301407961ec31a952f5298a5631013c5e31e8c305908f8d1817df30027d2609.md",
+      "processed_at": "2026-12-04T11:06:18.723907+00:00",
+      "published": "2026-12-03",
+      "sha256": "24f4db21c9e521dec8ce3707dfe5a403b4480aedf6573d2b2cc97ae2cadde751",
+      "source_id": "apple-ml-research",
+      "title": "Points That Matter: トレーニング不要の参照セグメンテーションにおける有益なポイント選択"
     },
     {
       "canonical_url": "https://research.google/blog/improving-the-academic-workflow-introducing-two-ai-agents-for-better-figures-and-peer-review/",
