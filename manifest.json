@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "313163907ed36646a8e5e9f6d6a0aee217364206d4e2a4aa9ffd447c6d43173f",
+  "dataset_digest": "5718e0a717409827849c59ed69d95ad7ca015a6fa8ac0e13ab5df7394b6b27b2",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -48,6 +48,18 @@
       "sha256": "b60b0c79bc4eb05e84ee336964074e11e4ab370458456ee7090f269072107551",
       "source_id": "apple-ml-research",
       "title": "言語識別機能の強化が多言語音声モデルの言語学習を改善する"
+    },
+    {
+      "canonical_url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+      "category": "ai-llm",
+      "id": "049fc3412c1d857f2fb359e52365bf26d1efa358247a36b55171b765a94868c6",
+      "llm_input_truncated": false,
+      "path": "notes/049fc3412c1d857f2fb359e52365bf26d1efa358247a36b55171b765a94868c6.md",
+      "processed_at": "2026-12-05T03:41:30.474662+00:00",
+      "published": "2026-12-04",
+      "sha256": "b5027d05d4906ebfa6fe9712db5ce09f525751377fd8a2a33d277f4e0700b629",
+      "source_id": "meta-engineering",
+      "title": "Metaの広告推薦モデリングにおける長期履歴コンテキストの拡張手法「Meta Long Memory Search Modeling」"
     },
     {
       "canonical_url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
@@ -480,6 +492,18 @@
       "sha256": "afbb243fb871b6e56b25ff338d8e55090d338c72a80d07e7b605787be5a4e02f",
       "source_id": "microsoft-research",
       "title": "TokenEconomizer：経験から学習してAIコーディングエージェントを効率化するオープンソースプラグイン"
+    },
+    {
+      "canonical_url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "category": "ai-llm",
+      "id": "170d2d8c97b42810327da364f3e0e8734053612d7ee5e127af064a37eaee0fe1",
+      "llm_input_truncated": false,
+      "path": "notes/170d2d8c97b42810327da364f3e0e8734053612d7ee5e127af064a37eaee0fe1.md",
+      "processed_at": "2026-12-05T03:41:35.293263+00:00",
+      "published": "2026-12-04",
+      "sha256": "d9bca225c60d6aaae1d011c0e009f936a0d97de95579b4f5471bd45c5d9f597a",
+      "source_id": "google-research",
+      "title": "Commitment tuning: アノテーション付き思考過程なしで推論モデルを訓練する"
     },
     {
       "canonical_url": "https://github.blog/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/",
