@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "5718e0a717409827849c59ed69d95ad7ca015a6fa8ac0e13ab5df7394b6b27b2",
+  "dataset_digest": "2f3a8d3001abb76742a38b5560824b05218bfde59ebcf2282f9426776369b923",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -2424,6 +2424,18 @@
       "sha256": "f4c18f25fe16255a2cda2e26e7a57da153f21e2a9640531a7b68349c6d71b6e2",
       "source_id": "apple-ml-research",
       "title": "GHARP: 大規模再構築事前学習に基づくリアルタイムガウシアン頭部アニメーション"
+    },
+    {
+      "canonical_url": "https://machinelearning.apple.com/research/core-contextual-representations",
+      "category": "ai-llm",
+      "id": "7c9bee72198ecaeeb8954c12dcd2d8e86a475b222ef5fbf20d2cb273b2783645",
+      "llm_input_truncated": false,
+      "path": "notes/7c9bee72198ecaeeb8954c12dcd2d8e86a475b222ef5fbf20d2cb273b2783645.md",
+      "processed_at": "2026-12-06T03:17:54.746525+00:00",
+      "published": "2026-12-05",
+      "sha256": "60935fbd0f0dc455c6a1c0e30e581c8c26311874a7b3f438b4fed3bfec0b8ef9",
+      "source_id": "apple-ml-research",
+      "title": "CoRe: 理解と生成の文脈表現を共同学習するフレームワーク"
     },
     {
       "canonical_url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
