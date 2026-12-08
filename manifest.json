@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "2f3a8d3001abb76742a38b5560824b05218bfde59ebcf2282f9426776369b923",
+  "dataset_digest": "84b721fd6d889e3a70115e02a67dcb6e292caf11ec106d9a29468ac62805f666",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -494,6 +494,18 @@
       "title": "TokenEconomizer：経験から学習してAIコーディングエージェントを効率化するオープンソースプラグイン"
     },
     {
+      "canonical_url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+      "category": "data",
+      "id": "16a3c946c4eb23c5ad71008d718f22df601cbfaac956f4c20bae0a3cbd2b8208",
+      "llm_input_truncated": false,
+      "path": "notes/16a3c946c4eb23c5ad71008d718f22df601cbfaac956f4c20bae0a3cbd2b8208.md",
+      "processed_at": "2026-12-08T07:45:48.043556+00:00",
+      "published": "2026-12-07",
+      "sha256": "794ddaa21f55fa190b3293994d3df751bc9e61292ccf845d52db3be54db8bc4d",
+      "source_id": "meta-engineering",
+      "title": "Meta、オープンソースの汎用実行エンジン「Velox」をLinux Foundationへ寄贈"
+    },
+    {
       "canonical_url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
       "category": "ai-llm",
       "id": "170d2d8c97b42810327da364f3e0e8734053612d7ee5e127af064a37eaee0fe1",
@@ -936,6 +948,18 @@
       "sha256": "259d3cd770e161ae807d1581ae2282bebb32ddb8a222d8212c1544497bced51b",
       "source_id": "github-blog",
       "title": "GitHub Universe 2026: スタックの全レイヤーを進化させる"
+    },
+    {
+      "canonical_url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+      "category": "ai-llm",
+      "id": "28c93fdb703550d9cd9a184bd7f23dcab278db74829985c74a841c29347aa018",
+      "llm_input_truncated": true,
+      "path": "notes/28c93fdb703550d9cd9a184bd7f23dcab278db74829985c74a841c29347aa018.md",
+      "processed_at": "2026-12-08T07:45:43.059980+00:00",
+      "published": "2026-12-07",
+      "sha256": "60af94ceed62a3577f3829dcd48a31ae4314ea3bafebe3faeb23c2e207fb6392",
+      "source_id": "meta-engineering",
+      "title": "Metaの広告推論フリート最適化における、ドメイン専門知識からAIエージェントへの展開"
     },
     {
       "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite/",
@@ -3506,6 +3530,18 @@
       "title": "統計的に最適でほぼ線形時間な仮説選択"
     },
     {
+      "canonical_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "category": "ai-llm",
+      "id": "a83dbb946fdc7f4db91d4cd7bdb0630b1ff5e51cd505f6f024c6de835a0e3ff0",
+      "llm_input_truncated": true,
+      "path": "notes/a83dbb946fdc7f4db91d4cd7bdb0630b1ff5e51cd505f6f024c6de835a0e3ff0.md",
+      "processed_at": "2026-12-08T07:45:30.393545+00:00",
+      "published": "2026-12-07",
+      "sha256": "dc5305549b5054cf52a8a9386aa2595d02328bd23baddace89dd3cb914692015",
+      "source_id": "github-blog",
+      "title": "Copilot Fusion：コーディングエージェントで1位、コストは3分の1を実現"
+    },
+    {
       "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-audio-model-updates/",
       "category": "ai-llm",
       "id": "a9626ff9b3612a77d379853ebdf135695481a3f91a7cd684c368778d399864eb",
@@ -4080,6 +4116,18 @@
       "sha256": "9cdfbb9173d36de9087058f7507f6b39f3fbed0b239dce3b0db20ca1d01cd578",
       "source_id": "google-research",
       "title": "AgentHands: XR空間におけるグラウンデッドなAIエージェント会話のための対話型ハンドジェスチャ生成"
+    },
+    {
+      "canonical_url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+      "category": "ai-llm",
+      "id": "c2d8fada08ac1478cd4e0483e41c788f608adc7bbd13ecc9615426dc53a7c1f2",
+      "llm_input_truncated": false,
+      "path": "notes/c2d8fada08ac1478cd4e0483e41c788f608adc7bbd13ecc9615426dc53a7c1f2.md",
+      "processed_at": "2026-12-08T07:45:52.349095+00:00",
+      "published": "2026-12-07",
+      "sha256": "b3bf2d38ba7aaeba5bd302e3d3286c4976ee315471fe477fa66d0f59bccb104d",
+      "source_id": "apple-ml-research",
+      "title": "Rubrics as Privileged Information for Open-Ended Generation"
     },
     {
       "canonical_url": "https://github.blog/security/how-we-found-24-android-vulnerabilities-using-our-open-source-ai-security-agent/",
