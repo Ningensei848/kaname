@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "84b721fd6d889e3a70115e02a67dcb6e292caf11ec106d9a29468ac62805f666",
+  "dataset_digest": "6f961efa50ddcac8715eaa25432610ba162d34a2077a8fbf24e120f29989ebe9",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -1718,6 +1718,18 @@
       "title": "Decooupled DiLoCo：弾力性に優れた分散AI学習の新フロンティア"
     },
     {
+      "canonical_url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "category": "ai-llm",
+      "id": "564c5f2f8b8830c2a1e6684dd98642279600d49017c261f995c204cc343d8817",
+      "llm_input_truncated": false,
+      "path": "notes/564c5f2f8b8830c2a1e6684dd98642279600d49017c261f995c204cc343d8817.md",
+      "processed_at": "2026-12-09T06:47:29.096808+00:00",
+      "published": "2026-12-08",
+      "sha256": "0136415f6ca9706cfac4887fabb33c45d6cdc3383450e50dffcc32181b837312",
+      "source_id": "google-research",
+      "title": "世界モデルと地域河川：WMOとの洪水予測パイロットの成果"
+    },
+    {
       "canonical_url": "https://deepmind.google/blog/ai-co-clinician/",
       "category": "ai-llm",
       "id": "5654ff81fc6392fb47d9a1431014164c74e16c861e1b756a50743cab9642a396",
@@ -2594,6 +2606,18 @@
       "title": "Google DeepMindが発表、AIの有害な操作（マニピュレーション）を防ぐための新たな研究と評価手法"
     },
     {
+      "canonical_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "category": "cybersecurity",
+      "id": "7f6aec4f55cfef6aaf0afa8882530f41a1e91b2c20a5a4e0bc373fcdab5e66e2",
+      "llm_input_truncated": true,
+      "path": "notes/7f6aec4f55cfef6aaf0afa8882530f41a1e91b2c20a5a4e0bc373fcdab5e66e2.md",
+      "processed_at": "2026-12-09T06:47:10.851899+00:00",
+      "published": "2026-12-08",
+      "sha256": "35d63b6c07570270e6d2430d932bfc9997402d4a870de8f7b897620ea4361755",
+      "source_id": "github-blog",
+      "title": "GitHub CLI拡張機能「gh secure」で公開リポジトリのセキュリティ設定を2分で有効化する方法"
+    },
+    {
       "canonical_url": "https://www.microsoft.com/en-us/research/blog/one-year-in-how-microsoft-research-asia-singapore-is-advancing-research-partnership-and-talent-for-real-world-impact/",
       "category": "ai-llm",
       "id": "80318b65db21017f02bdacaf91b6e9bf7e04176c7e2906c50c4ea603aa940fb4",
@@ -3228,6 +3252,18 @@
       "sha256": "f0a03f9b88e0d0c60a2571474c0217a3c9889ca03513b15ab35b927ca7401af6",
       "source_id": "google-deepmind",
       "title": "ヨーロッパにおけるロボット工学の未来を推進：Google DeepMindがアクセラレータープログラムの採択企業15社を発表"
+    },
+    {
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "category": "ai-llm",
+      "id": "99adaa101759c3fc6ad11559b30beb089e0b3ff1c2e43dc5936a11f9f3ebf790",
+      "llm_input_truncated": false,
+      "path": "notes/99adaa101759c3fc6ad11559b30beb089e0b3ff1c2e43dc5936a11f9f3ebf790.md",
+      "processed_at": "2026-12-09T06:47:24.685793+00:00",
+      "published": "2026-12-08",
+      "sha256": "044ba3bb94ffe7fddebd14af1d946b2f9226840b3aa146704ad3e543d1a59550",
+      "source_id": "google-deepmind",
+      "title": "Nano Banana 3が画像生成と編集に精密なクリエイティブ制御を提供"
     },
     {
       "canonical_url": "https://blog.cloudflare.com/personal-agents-visibility-control/",
