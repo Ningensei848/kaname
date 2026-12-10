@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "6f961efa50ddcac8715eaa25432610ba162d34a2077a8fbf24e120f29989ebe9",
+  "dataset_digest": "eebdb0313c2976681830e71c20e40dba9eb393b98f5a1aa9d10795ba70d4b1fe",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -1262,6 +1262,18 @@
       "title": "Cloudflare、完全なポスト量子移行を2027年に前倒しへ"
     },
     {
+      "canonical_url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "category": "cloud",
+      "id": "385ad5773af95fcb26d5c8fd116aea84c85380c03d5334216e30b28c760a1f71",
+      "llm_input_truncated": true,
+      "path": "notes/385ad5773af95fcb26d5c8fd116aea84c85380c03d5334216e30b28c760a1f71.md",
+      "processed_at": "2026-12-10T10:26:58.277678+00:00",
+      "published": "2026-12-10",
+      "sha256": "aeb2e2fbba5a994431e8b2acd8130adc5ee1acaf9d5d82582344156e20ef778d",
+      "source_id": "github-blog",
+      "title": "GitHub可用性レポート: 2026年11月"
+    },
+    {
       "canonical_url": "https://research.google/blog/building-better-ai-benchmarks-how-many-raters-are-enough/",
       "category": "ai-llm",
       "id": "393c90cae865ae86b0e3b364ce0f6ed794eb109393193a952676b51c178b9314",
@@ -2042,6 +2054,18 @@
       "title": "Metaが公開した認証付き時刻同期プロトコル「NTS」の導入解説"
     },
     {
+      "canonical_url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "category": "cybersecurity",
+      "id": "64f00c85daa18055df011d2c72cd2c9ecb93aeb3f8e5ccd85cb77931889be17b",
+      "llm_input_truncated": false,
+      "path": "notes/64f00c85daa18055df011d2c72cd2c9ecb93aeb3f8e5ccd85cb77931889be17b.md",
+      "processed_at": "2026-12-10T10:26:48.969831+00:00",
+      "published": "2026-12-09",
+      "sha256": "3fa7e0e16140d467279170ab8f3390642ee47b54168596a42962099a1ec7ac95",
+      "source_id": "cloudflare-security",
+      "title": "Cloudflare、オープンソースのセキュリティ監査スキルを刷新：コードベースの脆弱性検出能力を強化"
+    },
+    {
       "canonical_url": "https://research.google/blog/testing-llms-on-superconductivity-research-questions/",
       "category": "ai-llm",
       "id": "6525306b698216b750748ee1f30fffbae23b53d6195fcf456a426b0a38789167",
@@ -2678,6 +2702,18 @@
       "title": "Cloudflare、PHPの脆弱性「php2shell」（CVE-2026-109618およびCVE-2026-109619）に対する防御を展開"
     },
     {
+      "canonical_url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "category": "cybersecurity",
+      "id": "8225517a133ddc42717dcc3ac7630398770444dfa70f722f74bb557be148ef3a",
+      "llm_input_truncated": false,
+      "path": "notes/8225517a133ddc42717dcc3ac7630398770444dfa70f722f74bb557be148ef3a.md",
+      "processed_at": "2026-12-10T10:26:44.287901+00:00",
+      "published": "2026-12-10",
+      "sha256": "c45a7491910a90c52eebe6f651ee176feb181132f585ae5ec02145de398f2281",
+      "source_id": "cloudflare-security",
+      "title": "Cloudflare、ベルギーにおけるパブリックDNSリゾルバ「1.1.1.1」の提供停止を発表"
+    },
+    {
       "canonical_url": "https://research.google/blog/beyond-one-on-one-authoring-simulating-and-testing-dynamic-human-ai-group-conversations/",
       "category": "ai-llm",
       "id": "823f1395b6b4e60ea7d5a65e621234193f09bc7dc935dd9069cda143eebb5c82",
@@ -2760,6 +2796,18 @@
       "sha256": "0d71d4af056a2989d7e06d4c99d27c2ed6fcde49c57063c0e0e288d9536d37ff",
       "source_id": "cloudflare-security",
       "title": "Cloudflare、PHPの脆弱性を対象としたCTF（Capture the Flag）チャレンジを開催"
+    },
+    {
+      "canonical_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "category": "cybersecurity",
+      "id": "8444916b7e2d6dab7c7fabb00a3a3a69ea92e9bd7338157f4323c9a76564aa44",
+      "llm_input_truncated": true,
+      "path": "notes/8444916b7e2d6dab7c7fabb00a3a3a69ea92e9bd7338157f4323c9a76564aa44.md",
+      "processed_at": "2026-12-10T10:27:02.358213+00:00",
+      "published": "2026-12-09",
+      "sha256": "57b6a185e530ec27d7d3aeccec9539302c94c80ee49e2ec1afcac3e4ad192d61",
+      "source_id": "github-blog",
+      "title": "GitHubセキュリティバグ報奨金プログラムの12年間の歩みと2026年の主な成果"
     },
     {
       "canonical_url": "https://research.google/blog/mapping-the-modern-world-how-s2vec-learns-the-language-of-our-cities/",
@@ -3000,6 +3048,30 @@
       "sha256": "dd60050c0c43b81bf6dac901983bb497da8692aadfaf16d4709a609118781813",
       "source_id": "google-deepmind",
       "title": "Google DeepMind、米エネルギー省の「ジェネシス・ミッション」を支援し科学的発見を加速"
+    },
+    {
+      "canonical_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "category": "ai-llm",
+      "id": "8f6819216f3a337d1f00dda1fa9f8646016ae632a9bc5a264dc03fd2a61e1035",
+      "llm_input_truncated": true,
+      "path": "notes/8f6819216f3a337d1f00dda1fa9f8646016ae632a9bc5a264dc03fd2a61e1035.md",
+      "processed_at": "2026-12-10T10:26:53.424695+00:00",
+      "published": "2026-12-09",
+      "sha256": "00a1fbc6b911d8ba4357726db8bd7ffc090f4adc3dd9f2dac4ebbaabbe7167ae",
+      "source_id": "github-blog",
+      "title": "アルゴレイブから量子コンピューティングまで：チャールズ・スタイルズに学ぶクリエイティブコーディング"
+    },
+    {
+      "canonical_url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
+      "category": "hardware",
+      "id": "8fd7a711fc712a2e40e3e3dee2cec0558943717481fde182f96798b2b25f2e71",
+      "llm_input_truncated": false,
+      "path": "notes/8fd7a711fc712a2e40e3e3dee2cec0558943717481fde182f96798b2b25f2e71.md",
+      "processed_at": "2026-12-10T10:27:14.043174+00:00",
+      "published": "2026-12-09",
+      "sha256": "8c2656f7d6854c65763dd125c736d415dcf26f7002ee5dd3c823e9ded5786d16",
+      "source_id": "meta-engineering",
+      "title": "AIグラスにおけるバッテリー寿命エンジニアリング：Meta Tech Podcast"
     },
     {
       "canonical_url": "https://www.microsoft.com/en-us/research/blog/improving-synthesis-prediction-of-small-molecules-at-scale-with-retrochimera/",
@@ -4356,6 +4428,18 @@
       "sha256": "f43e7001952e58f58941a6938508bdad7843d63653acfa6408a9018a635b97d8",
       "source_id": "meta-engineering",
       "title": "Metaが広告ランキングモデル全体へのML技術展開をAIエージェントでスケーリングする方法"
+    },
+    {
+      "canonical_url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+      "category": "ai-llm",
+      "id": "ce3c64c8020398c88a64c3afece9450f4a7ca9c1c085c6d0f79dd6d0600e7e08",
+      "llm_input_truncated": false,
+      "path": "notes/ce3c64c8020398c88a64c3afece9450f4a7ca9c1c085c6d0f79dd6d0600e7e08.md",
+      "processed_at": "2026-12-10T10:27:18.186534+00:00",
+      "published": "2026-12-09",
+      "sha256": "7c1c40f036a9862f076cdbd7f83ddda1e0ce0e5314649b1fcb78667baaa7e04f",
+      "source_id": "apple-ml-research",
+      "title": "AIエージェントには外部メモリだけでなく持続的な認識能力が必要である"
     },
     {
       "canonical_url": "https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus/",
