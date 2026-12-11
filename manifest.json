@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "eebdb0313c2976681830e71c20e40dba9eb393b98f5a1aa9d10795ba70d4b1fe",
+  "dataset_digest": "97ae34ba51ba8d657686ad5c1b4dfb3fea2aedf8c167d9609e996afd8347a68d",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -168,6 +168,18 @@
       "sha256": "e507d4f75d91adfd237dfe779484d2584307163b6fc6b916463977ee28ad84e8",
       "source_id": "google-deepmind",
       "title": "AIを活用した科学と教育によるインドでの発見の加速"
+    },
+    {
+      "canonical_url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "category": "ai-llm",
+      "id": "0853637b4a30813676ba384c5880f7b867f599fe33d641ff632534851d776df1",
+      "llm_input_truncated": true,
+      "path": "notes/0853637b4a30813676ba384c5880f7b867f599fe33d641ff632534851d776df1.md",
+      "processed_at": "2026-12-11T11:37:07.711230+00:00",
+      "published": "2026-12-11",
+      "sha256": "be3326f98db367cee7c64c1fd3dec91a19d484bd0f61c91d0eb22e797c88a453",
+      "source_id": "microsoft-research",
+      "title": "NeurIPS 2026におけるマイクロソフトの研究：AIの未来を形作る成果と口頭発表論文"
     },
     {
       "canonical_url": "https://blog.cloudflare.com/workers-granular-authorization/",
@@ -684,6 +696,18 @@
       "sha256": "77a7b5b0e2ecb843e5436d328741a7736392845c9d105e9590f7e0b665c39a20",
       "source_id": "github-blog",
       "title": "エージェント規模のGitインフラストラクチャへの移行：GitHubのAzure移行と次世代ストレージの展望"
+    },
+    {
+      "canonical_url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+      "category": "ai-llm",
+      "id": "1edc61cfdab7fba3068017129c79ca94aad9a1ab91826475ab00f7ae1c11876a",
+      "llm_input_truncated": false,
+      "path": "notes/1edc61cfdab7fba3068017129c79ca94aad9a1ab91826475ab00f7ae1c11876a.md",
+      "processed_at": "2026-12-11T11:37:03.558854+00:00",
+      "published": "2026-12-10",
+      "sha256": "9f24392e139a33ae481517b800a860ad4c382ffdc8b938d77afbf9cfe01944de",
+      "source_id": "apple-ml-research",
+      "title": "データ依存型事象の確率推定のための統一的フレームワーク"
     },
     {
       "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-pro-image-developers/",
@@ -1634,6 +1658,18 @@
       "title": "Google DeepMindが「Gemini Robotics-ER 1.6」を発表：身体化推論を強化したリアルワールド向けロボットモデル"
     },
     {
+      "canonical_url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+      "category": "ai-llm",
+      "id": "4fec0c5330ee98ee8eb4276340338c4b86500c498b30f79d4de47916cef3ed0f",
+      "llm_input_truncated": false,
+      "path": "notes/4fec0c5330ee98ee8eb4276340338c4b86500c498b30f79d4de47916cef3ed0f.md",
+      "processed_at": "2026-12-11T11:36:59.134518+00:00",
+      "published": "2026-12-10",
+      "sha256": "0a1f24dbaf2ea252c88825abdf22de572db179a928885ba1e8f17887930e0f7b",
+      "source_id": "apple-ml-research",
+      "title": "Knack: 固定オプションおよびランキングタスク向けのサンプル効率の高いオンザジョブ学習"
+    },
+    {
       "canonical_url": "https://github.blog/ai-and-ml/github-copilot/github-copilot-app-for-beginners-how-to-teach-copilot-about-your-codebase/",
       "category": "ai-llm",
       "id": "505a78cb1531fe4f4de4401d9e1993193700c29e637b692ded5fbc4f8863b99b",
@@ -2100,6 +2136,18 @@
       "sha256": "ccec2ecd284be99c232c173ecec793d3f47cc1e87a2526a0dee135ab23e9b6f6",
       "source_id": "google-deepmind",
       "title": "Google DeepMindがインドの次世代イノベーター支援に向け「ATL Saathi」のライブパイロット版を発表"
+    },
+    {
+      "canonical_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "category": "ai-llm",
+      "id": "65f5081eb32afefacdeb02886f37e2306717e83260d99529c607819fc86e6f76",
+      "llm_input_truncated": false,
+      "path": "notes/65f5081eb32afefacdeb02886f37e2306717e83260d99529c607819fc86e6f76.md",
+      "processed_at": "2026-12-11T11:36:41.761563+00:00",
+      "published": "2026-12-10",
+      "sha256": "78515d6de0c82ee4d56a007dbe28d4eff1ffbae32be1431329eee85a32946621",
+      "source_id": "google-deepmind",
+      "title": "AlphaFold Kinome：細胞内の内部配線をマッピングする新しい分子生物学モデル"
     },
     {
       "canonical_url": "https://blog.cloudflare.com/verified-bots-accountability/",
@@ -4034,6 +4082,18 @@
       "title": "都市の保護：AIを活用した都市型突発洪水予測の導入"
     },
     {
+      "canonical_url": "https://machinelearning.apple.com/research/astra-bench",
+      "category": "ai-llm",
+      "id": "b811f94d7c6ead074bed8f8c2ce376218031f72c89dd90bf3050e7d0207cb1dc",
+      "llm_input_truncated": false,
+      "path": "notes/b811f94d7c6ead074bed8f8c2ce376218031f72c89dd90bf3050e7d0207cb1dc.md",
+      "processed_at": "2026-12-11T11:36:55.173528+00:00",
+      "published": "2026-12-10",
+      "sha256": "3fc2930e69020991596fd461fd697bc788982729fdb8a2b00a4a4a25b28ce3db",
+      "source_id": "apple-ml-research",
+      "title": "ASTRA-bench：パーソナルユーザーコンテキストを用いたツール使用エージェントの推論・行動計画評価"
+    },
+    {
       "canonical_url": "https://research.google/blog/transfer-learning-for-genomic-prediction-in-underrepresented-populations/",
       "category": "ai-llm",
       "id": "b8eddf3f31195b49a8b9ad847fff69fbedca9eb41df43680050d836637ad32cf",
@@ -4500,6 +4560,18 @@
       "sha256": "d2afa4ca24261b1c4a702716b6fe248fe9c69c1c2cd1428dc53e0dbf51761086",
       "source_id": "microsoft-research",
       "title": "生徒の学習をシミュレートしてAIチューターを改善する（StudentSim）"
+    },
+    {
+      "canonical_url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+      "category": "cybersecurity",
+      "id": "d12535e64d5c4cbc2ab767870623db7f1a97b92a0e0787575c81a14b37143d47",
+      "llm_input_truncated": false,
+      "path": "notes/d12535e64d5c4cbc2ab767870623db7f1a97b92a0e0787575c81a14b37143d47.md",
+      "processed_at": "2026-12-11T11:36:50.869607+00:00",
+      "published": "2026-12-10",
+      "sha256": "29a4a3130629c862bde2be7f844669b19066986a08217a43d54414407fa4afb6",
+      "source_id": "meta-engineering",
+      "title": "Oblivious HTTP（OHTTP）：Metaにおけるプライバシー保護の強化"
     },
     {
       "canonical_url": "https://deepmind.google/blog/securing-the-future-of-ai-agents/",
@@ -5234,6 +5306,18 @@
       "title": "DS-STAR: 最先端の汎用データサイエンスエージェント"
     },
     {
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "category": "ai-llm",
+      "id": "f659a96bd415676c103d5dd158d3d1e5f2f816a6bb3d10e118e298305872c473",
+      "llm_input_truncated": false,
+      "path": "notes/f659a96bd415676c103d5dd158d3d1e5f2f816a6bb3d10e118e298305872c473.md",
+      "processed_at": "2026-12-11T11:36:36.970138+00:00",
+      "published": "2026-12-10",
+      "sha256": "25327efed0992ec139f934ad3391dbdf0ac93183938e076ed27bcc864b066d24",
+      "source_id": "google-deepmind",
+      "title": "Google DeepMind、リアルタイムおよび長時間の音声認識に特化した音声モデル「Gemini Transcribe Live 1」および「Gemini Transcribe 1」を発表"
+    },
+    {
       "canonical_url": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/",
       "category": "ai-llm",
       "id": "f7417e91be2ba9a2fcc02c883382f5ce9b18247df0ac85b50b02cf6e9070cba3",
@@ -5376,6 +5460,18 @@
       "sha256": "31f1f11b6f586038b9aa26ec215301c2594a32cdb896978a6ebcda809e10f349",
       "source_id": "google-research",
       "title": "ATLAS：多言語モデルのための実践的スケーリング則"
+    },
+    {
+      "canonical_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "category": "cybersecurity",
+      "id": "fc424feda83e41b6715fededf8c2367e14dd254577535ffcd1ca8c0ff6e75f06",
+      "llm_input_truncated": true,
+      "path": "notes/fc424feda83e41b6715fededf8c2367e14dd254577535ffcd1ca8c0ff6e75f06.md",
+      "processed_at": "2026-12-11T11:36:30.051345+00:00",
+      "published": "2026-12-10",
+      "sha256": "ca38e1e1da0c1a25056f65b1fa5bf08e8a88e4145a10837357f4f587f42e50af",
+      "source_id": "github-blog",
+      "title": "2026年5月のGitHubセキュリティインシデントに関する続報"
     },
     {
       "canonical_url": "https://engineering.fb.com/2026/10/13/ml-applications/generative-ads-model-gem-scaling-frontier-ads-ai/",
