@@ -5,7 +5,7 @@
 
 | 工程 | 操作・権限 | 失敗時 |
 |---|---|---|
-| collect | 既存WIFで収集・audit。成功後にGCS読取りexport。`contents: read`、`id-token: write`、既存通知用`issues: write` | 後続公開を停止 |
+| collect | 既存WIFで収集・audit。成功後にGCS読取りexport。`contents: read`、`id-token: write`、既存通知用`issues: write` | 定期実行のfeed・fetch・convert失敗は、保存成功または他ソースの処理完了があればauditへ進む。他の失敗は後続公開を停止 |
 | publish | 公開snapshot artifactのみ取得。`contents: write`でcontentへnon-force push、fresh cloneで全bytesを検証後、完全版/差分Releaseをdraftで検査してpublish | Pagesを停止。競合は上書きしない |
 | pages | 固定Releaseから全体を復元してbuild/deploy（手動はGit互換も可）。`contents: read`、`pages: write`、`id-token: write` | 失敗状態と配信版照合を記録 |
 | notify-publication | GCS/収集Secretを使わず`issues: write`でstageとrun URLを通知 | 通知job自体の失敗はActionsで確認 |
@@ -15,6 +15,8 @@ Git/Pages jobへGemini/GCSのSecretを渡しません。artifactは検証済み�
 入力snapshot不整合、remote取得失敗、content branch不在、競合は固定errorで停止し、force pushや自動branch作成をしません。
 日次Pagesは既に後続版へ進んだcommitのdeployを拒否します。手動の履歴版deployは[Pages手順](pages.md)で行います。
 Git更新なしでもPagesを再deployし、前回の公開失敗を再試行できます。
+
+Pagesの依存監査で停止した場合、Actionsログに対象パッケージ名が出ます。DependabotはWebの間接依存を毎日確認し、許容範囲のlockfile更新をPRにします。修正後はPagesの手動実行で現在のcontentを配信できます。
 
 ## Batch受入の事前検査
 
@@ -44,6 +46,7 @@ gh workflow run daily.yml --repo Ningensei848/kaname --ref main -f publish_only=
 
 ## 通知と復旧
 
+定期実行で一部のソースが失敗した場合も、収集レポートには失敗を記録します。取得・変換に失敗した記事はpendingに残り、次回の対象になります。公開には保存済みNoteのauditとexportの成功が必要です。
 source/collectorの連続失敗と予算通知は従来の閾値を使います。
 sourceの失敗回数は実際に処理を完了したsourceだけでresetし、未処理sourceと旧reportの不確かな成功は維持します。
 収集/audit/export/Git/Pagesの失敗は、閾値を待たずGitHub run IDごとのIssueで通知します。

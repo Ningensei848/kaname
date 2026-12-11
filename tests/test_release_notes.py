@@ -363,3 +363,23 @@ def test_release_pages_preserves_git_artifact_and_refuses_modified_bytes(pages, 
 
 # Reuse the real Git-bound artifact fixture rather than inventing a weaker one.
 from test_pages import pages
+
+
+def test_new_release_survives_lagging_draft_listing_and_public_tag(snapshots, monkeypatch):
+    api = GitHub(snapshots)
+    delays = []
+    monkeypatch.setattr('kaname.release_publication.time.sleep', delays.append)
+
+    def lagged(request):
+        path = request.url.path
+        if request.method == 'GET' and path.endswith('/releases'):
+            return httpx.Response(200, json=[])
+        if '/releases/tags/' in path and api.releases and len(delays) < 2:
+            return httpx.Response(404)
+        return api.handle(request)
+
+    with httpx.Client(transport=httpx.MockTransport(lagged)) as http:
+        client = ReleaseClient('owner/repo', 'private-token', http)
+        result = publish_release(snapshots[0], '1' * 40, client)
+    assert result['notes'] == 2 and delays == [1, 2]
+    assert len(api.releases) == 1 and len(api.data) == 2

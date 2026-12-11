@@ -18,7 +18,7 @@ test('rejects new advisories and the two withdrawn former exceptions', () => {
   ]) {
     const report = clean()
     report.vulnerabilities[name] = { name, via: [{ url }] }
-    assert.throws(() => checkReport(report), /unreviewed_dependency_advisory/)
+    assert.throws(() => checkReport(report), { message: 'unreviewed_dependency_advisory: ' + name })
   }
   const inconsistent = clean()
   inconsistent.metadata.vulnerabilities.high = 1

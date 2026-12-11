@@ -88,7 +88,15 @@ class ReleaseClient:
             else:
                 raise ExportError('release_listing_limit')
         if result is None and not missing:
-            raise ExportError('release_missing')
+            # Required tags may briefly return 404 after a Release goes public.
+            # Retry reads only. A persistently missing base still blocks publication.
+            for delay in (1, 2, 4):
+                time.sleep(delay)
+                result = self.request('GET', '/releases/tags/' + tag, missing=True)
+                if result is not None:
+                    break
+            else:
+                raise ExportError('release_missing')
         return result
 
     def tag_commit(self, tag, *, missing=False):
@@ -180,8 +188,9 @@ class ReleaseClient:
         except (httpx.HTTPError, ValueError):
             raise ExportError('release_download_failed') from None
 
-    def bundle(self, tag, *, allow_draft=False):
-        release = self.get(tag, include_draft=allow_draft)
+    def bundle(self, tag, *, allow_draft=False, release_id=None):
+        release = (self.get(tag, include_draft=allow_draft) if release_id is None else
+                   self.request('GET', '/releases/' + str(release_id)))
         if (release.get('tag_name') != tag or release.get('prerelease') or
                 release.get('draft') and not allow_draft):
             raise ExportError('release_not_published')
@@ -195,13 +204,14 @@ class ReleaseClient:
         packed = self.download(by_name[ARCHIVE], MAX_ARCHIVE)
         return value, packed
 
-    def restore_files(self, tag, *, allow_draft=False):
+    def restore_files(self, tag, *, allow_draft=False, release_id=None):
         bundles, seen = [], set()
         for _ in range(MAX_DEPTH + 1):
             if tag in seen:
                 raise ExportError('release_chain_cycle')
             seen.add(tag)
-            value, packed = self.bundle(tag, allow_draft=allow_draft and not bundles)
+            value, packed = self.bundle(tag, allow_draft=allow_draft and not bundles,
+                                        release_id=None if bundles else release_id)
             bundles.append((value, packed))
             if value['kind'] == 'full':
                 break
@@ -290,7 +300,10 @@ def _publish_release(root, commit, client):
         if name not in names:
             client.upload(existing, name, data)
     # Validate remote staged bytes and the entire chain BEFORE making visible.
-    staged, files = client.restore_files(tag, allow_draft=True)
+    release_id = existing.get('id')
+    if type(release_id) is not int or release_id <= 0:
+        raise ExportError('invalid_release_listing')
+    staged, files = client.restore_files(tag, allow_draft=True, release_id=release_id)
     if staged != value or snapshot_digest(files) != target['snapshot_digest']:
         raise ExportError('release_remote_mismatch')
     client.request('PATCH', '/releases/' + str(existing['id']), json=dict(draft=False, make_latest='false'))
