@@ -350,6 +350,7 @@ jobs:
           RETRY_STANDARD_CONTENT: ${{ inputs.retry_standard_content }}
         run: |
           args=(run)
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then args+=(--allow-source-failures); fi
           if [[ -n "$COLLECTION_MODE" && "$COLLECTION_MODE" != configured ]]; then args+=(--llm-mode "$COLLECTION_MODE"); fi
           if [[ -n "$MAX_CALLS" ]]; then args+=(--max-calls "$MAX_CALLS"); fi
           if [[ -n "$MAX_COST_USD" ]]; then args+=(--max-cost-usd "$MAX_COST_USD"); fi

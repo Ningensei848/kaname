@@ -93,6 +93,12 @@ class RunReport:
             failure["diagnostics"] = diagnostics
         self.failures.append(failure)
 
+    def can_publish_partial(self):
+        """Only source-local errors with proven progress may proceed to the state audit."""
+        return (self.status == "failed" and bool(self.saved or self.source_completed_ids)
+                and bool(self.failures) and all(f["source_id"] and f["stage"] in {"feed", "fetch", "convert"}
+                                                for f in self.failures))
+
     def finish(self):
         self.finished_at = now()
         self.status = "failed" if self.failures else "success"

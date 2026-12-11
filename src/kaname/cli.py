@@ -191,7 +191,14 @@ def main(argv=None):
         if args.retry_standard_content:
             options['retry_standard_content'] = args.retry_standard_content
         report = Pipeline(app, sources, store, fetcher, Converter(), gemini, **options).run(dry_run=dry)
-        return 0 if report.status == "success" else 1
+        if report.status == "success":
+            return 0
+        if args.allow_source_failures and report.can_publish_partial():
+            logging.warning("Collection incomplete: %d source errors, %d saved, %d pending. "
+                            "Continuing to independent state audit.", len(report.failures),
+                            report.saved, report.pending_after)
+            return 0
+        return 1
     except ExportError as exc:
         return _json_result(dict(status="failed", code=str(exc)), ensure_ascii=True, status_exit=True)
     except Exception as exc:

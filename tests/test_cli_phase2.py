@@ -239,3 +239,36 @@ def test_parser_errors_keep_exit_two(arguments):
     with pytest.raises(SystemExit) as exc:
         main(arguments)
     assert exc.value.code == 2
+
+
+def test_scheduled_run_publishes_healthy_note_and_retries_failed_article(harness, monkeypatch, tmp_path):
+    from kaname.audit import audit_state
+    from kaname.publication import export_notes
+    from kaname.state import State
+
+    h = harness
+    broken = 'https://example.com/b'
+    h.fetcher.pages[broken] = b'<html></html>'
+    h.app.processing.article_policy = 'new_only'
+    monkeypatch.setenv('GEMINI_API_KEY', 'fixture-only')
+    monkeypatch.setattr(cli, 'load_config', lambda *args: (h.app, [h.source]))
+    monkeypatch.setattr(cli, 'GCSStore', lambda _: h.store)
+    monkeypatch.setattr(cli, 'SourceFetcher', lambda _: h.fetcher)
+    monkeypatch.setattr(cli, 'Fetcher', lambda _: h.fetcher)
+    monkeypatch.setattr(h.fetcher, 'close', lambda: None, raising=False)
+    monkeypatch.setattr(cli, 'Gemini', lambda *args: h.gemini)
+    monkeypatch.setattr(h.gemini, 'close', lambda: None)
+
+    assert main(['run', '--allow-source-failures']) == 0
+    report, = [json.loads(h.store.read(key)) for key in h.store.list('runs/')]
+    assert report['status'] == 'failed' and report['saved'] == 1
+    assert [failure['stage'] for failure in report['failures']] == ['convert']
+    assert [item.url for item in State(h.store).pending()] == [broken]
+    assert audit_state(h.store)['status'] == 'success'
+    export_notes(h.store, tmp_path / 'snapshot')
+    assert len(list((tmp_path / 'snapshot' / 'notes').rglob('*.md'))) == 1
+
+    h.fetcher.pages[broken] = b'<article>Recovered body</article>'
+    assert main(['run', '--allow-source-failures']) == 0
+    assert not State(h.store).pending() and len(State(h.store).rows) == 2
+    assert len(h.sdk.calls) == 2

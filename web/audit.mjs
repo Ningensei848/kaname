@@ -10,7 +10,8 @@ export function checkReport(report) {
       ['info', 'low', 'moderate', 'high', 'critical', 'total'].some(key =>
         !Number.isInteger(counts[key]) || counts[key] < 0)) throw Error('dependency_audit_unavailable')
   if (Object.keys(entries).length || Object.values(counts).some(value => value !== 0)) {
-    throw Error('unreviewed_dependency_advisory')
+    const packages = Object.keys(entries).sort().join(', ')
+    throw Error(`unreviewed_dependency_advisory: ${packages || 'inconsistent counts'}`)
   }
   return { advisories: 0 }
 }

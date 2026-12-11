@@ -26,6 +26,8 @@ def parse_args(argv):
     parser.add_argument("--remote", action="store_true", help="GET the existing Batch result; batch-inspect only")
     parser.add_argument("--job-name", help="matching Gemini job resource name; batch-bind only")
     parser.add_argument("--llm-mode", choices=["standard", "batch"], help="override configured mode for run/dry-run")
+    parser.add_argument("--allow-source-failures", action="store_true",
+                        help="allow publication after isolated feed/fetch/convert failures and healthy progress")
     parser.add_argument("--max-calls", type=int, help="run limit; increases require a standard --max-cost-usd cap")
     parser.add_argument("--max-cost-usd", type=Decimal, help="estimated standard generation cost cap for this run; stops on uncertain usage")
     parser.add_argument('--max-output-tokens', type=int, help='explicit output recovery limit; standard run with --max-calls 1 and --max-cost-usd only')
@@ -35,6 +37,8 @@ def parse_args(argv):
 
 
 def validate_args(args, app):
+    if args.allow_source_failures and args.command != "run":
+        raise ValueError("--allow-source-failures requires run")
     if args.retry_standard_content:
         import re
         if (args.command != 'run' or (args.llm_mode or app.llm.mode) != 'standard' or

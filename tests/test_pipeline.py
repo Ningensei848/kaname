@@ -141,3 +141,15 @@ def test_html_author_is_written_to_note(harness):
     note = h.store.read(h.store.list("notes/")[0]).decode()
     assert "author:\n- '[[Alice Example]]'" in note
     assert "- Author: Alice Example" in note
+
+
+def test_partial_publication_requires_progress_and_only_source_failures(harness):
+    h = harness
+    h.fetcher.pages['https://example.com/a'] = OSError('offline')
+    assert not h.pipeline.run().can_publish_partial()
+    h.fetcher.pages['https://example.com/b'] = b'<p>Healthy article</p>'
+    h.store.fail_prefix = 'runs/'
+    report = h.pipeline.run()
+    assert report.saved == 1
+    assert {f['stage'] for f in report.failures} == {'fetch', 'report_save'}
+    assert not report.can_publish_partial()
