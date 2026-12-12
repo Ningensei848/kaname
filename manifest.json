@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "97ae34ba51ba8d657686ad5c1b4dfb3fea2aedf8c167d9609e996afd8347a68d",
+  "dataset_digest": "7d29deba4616604c0c4a59d452d5525317b584ea1c402a2c1abe2a0eeab12c92",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -408,6 +408,18 @@
       "sha256": "6138997cc6bb2540cad2cd244e10ec239b33db73833d233c37612201dbcdc565",
       "source_id": "google-research",
       "title": "スマートウォッチの受動センサーを活用した高血圧の兆候検知AIシステムの研究"
+    },
+    {
+      "canonical_url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "category": "ai-llm",
+      "id": "143e1651f3d1b153a7265fb057aee7ef45d0841bde4b660b63e44de66596e4a4",
+      "llm_input_truncated": false,
+      "path": "notes/143e1651f3d1b153a7265fb057aee7ef45d0841bde4b660b63e44de66596e4a4.md",
+      "processed_at": "2026-12-12T11:54:35.375548+00:00",
+      "published": "2026-12-11",
+      "sha256": "0a5de8d6c03b38dadb82dc3c95f6b92b21aa8fcb3c0ca7fcbcdd44529068f62a",
+      "source_id": "google-research",
+      "title": "10年の軌跡：基礎研究の論文から100万件のAI眼科検診へ"
     },
     {
       "canonical_url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
@@ -1922,6 +1934,18 @@
       "title": "北アイルランドの教師がAIを活用して授業時間を確保、Google DeepMindのパイロットプログラム成果"
     },
     {
+      "canonical_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "category": "ai-llm",
+      "id": "59db2235fae7e4002bf39feafc83c109f1f54a0376adef08a3733c493812046d",
+      "llm_input_truncated": false,
+      "path": "notes/59db2235fae7e4002bf39feafc83c109f1f54a0376adef08a3733c493812046d.md",
+      "processed_at": "2026-12-12T11:54:26.193284+00:00",
+      "published": "2026-12-11",
+      "sha256": "99b4f0b21c87e200b0560f0bf5b43458344afb3c8711029002341606d7a22fec",
+      "source_id": "google-deepmind",
+      "title": "Google DeepMind、ミリ秒単位で送電網の混雑を緩和する2つの機械学習モデル「CANOS-PST」「CANOS-Switch」を発表"
+    },
+    {
       "canonical_url": "https://blog.cloudflare.com/ai-driven-cryptography-discovery/",
       "category": "cybersecurity",
       "id": "59ef4263b0c403951665968fbaf1e206b852a092cda6fef4ed1fa66270d63ed9",
@@ -2352,6 +2376,18 @@
       "sha256": "646b9c6d30c718c5f8ea27bedc26c91dcf798a53e46be40a5b9ed0f24a6a9207",
       "source_id": "google-research",
       "title": "Sequential Attention：精度を犠牲にせずにAIモデルをよりスリムかつ高速にする手法"
+    },
+    {
+      "canonical_url": "https://blog.cloudflare.com/pq-your-domain/",
+      "category": "cybersecurity",
+      "id": "737988bf1871d39ac5df7e9ef2e2eb939cd4de8ff285cbfc7431d9466612acd3",
+      "llm_input_truncated": true,
+      "path": "notes/737988bf1871d39ac5df7e9ef2e2eb939cd4de8ff285cbfc7431d9466612acd3.md",
+      "processed_at": "2026-12-12T11:54:20.499410+00:00",
+      "published": "2026-12-11",
+      "sha256": "96fd9077670d49d0ca0c4d5d94c5a6dbd38c03d17efde91b3e13f5dc915f1fd4",
+      "source_id": "cloudflare-security",
+      "title": "期限に先駆けて：Cloudflareがドメインの暗号化をポスト量子暗号へアップグレードする方法"
     },
     {
       "canonical_url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
