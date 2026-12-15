@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "7d29deba4616604c0c4a59d452d5525317b584ea1c402a2c1abe2a0eeab12c92",
+  "dataset_digest": "3764c897710a482be44a18c2a52806fe631400e73ed61a1f9a066a539f823dca",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -1142,6 +1142,18 @@
       "title": "CloudflareがAI学習拒否と検索インデックス維持を両立する「Disallow AI Training」設定を発表"
     },
     {
+      "canonical_url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+      "category": "cloud",
+      "id": "2fc3c0d82cbd56d019f120a9a66e311a1bbe57d94a22eab7fa1b5454d74ec287",
+      "llm_input_truncated": true,
+      "path": "notes/2fc3c0d82cbd56d019f120a9a66e311a1bbe57d94a22eab7fa1b5454d74ec287.md",
+      "processed_at": "2026-12-15T16:04:50.314273+00:00",
+      "published": "2026-12-14",
+      "sha256": "323416373813be33569e9d165a8f7aa608138ffa47f196b0f363c06a4e604ae3",
+      "source_id": "meta-engineering",
+      "title": "バッチ処理からストリーミング処理へ：Metaが大規模システム移行方法論を再利用した事例"
+    },
+    {
       "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
       "category": "ai-llm",
       "id": "30aaa77a962aeda46534d4aa7283ee78c117d794f9c089243a5c67ca3c6c1135",
@@ -1634,6 +1646,18 @@
       "title": "実世界に向けた合成データセットの設計：メカニズムデザインと第一原理からの推論"
     },
     {
+      "canonical_url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+      "category": "cybersecurity",
+      "id": "4cc244f766761439a7146622b6c7ee8a294bf61fbd9f2750b4fbfd17c9d33c85",
+      "llm_input_truncated": false,
+      "path": "notes/4cc244f766761439a7146622b6c7ee8a294bf61fbd9f2750b4fbfd17c9d33c85.md",
+      "processed_at": "2026-12-15T16:04:55.130341+00:00",
+      "published": "2026-12-14",
+      "sha256": "346fe587fa6226d2abb22c6c750cae5f580f7f03f1e9fb91e54ac57577d5551b",
+      "source_id": "meta-engineering",
+      "title": "Metaが探求するAIを活用したプライバシー脆弱性検出の手法"
+    },
+    {
       "canonical_url": "https://engineering.fb.com/2026/09/21/connectivity/petal-petabit-transoceanic-subsea-cable/",
       "category": "network",
       "id": "4dc567c65721f554a39cfc1517e2b73d6245320c288d6214290eaa74e0cac631",
@@ -1656,6 +1680,18 @@
       "sha256": "6a4fe82ffdb339423e3a5f24e7cd0fbccdb11c744feacc159e479def2251a3df",
       "source_id": "github-blog",
       "title": "オープンソースのメンテナーには追加のAIバグレポートではなく修正が必要である"
+    },
+    {
+      "canonical_url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "category": "ai-llm",
+      "id": "4f1e6d33f0c6529880e144ebe3ce2565981339177bbb017c6ee7bc1b3fbd8289",
+      "llm_input_truncated": false,
+      "path": "notes/4f1e6d33f0c6529880e144ebe3ce2565981339177bbb017c6ee7bc1b3fbd8289.md",
+      "processed_at": "2026-12-15T16:05:00.378614+00:00",
+      "published": "2026-12-14",
+      "sha256": "6cc9e7f8fca90aa47f3eed21360c0d9c5919e044ed1942f64757e4908d9c1f9e",
+      "source_id": "microsoft-research",
+      "title": "AIモデルの拒否行動を小規模な重み編集で除去する手法「Sparbliteration」とトレーニングベース防御「Fool's Gold」の検証"
     },
     {
       "canonical_url": "https://deepmind.google/blog/gemini-robotics-er-1-6/",
@@ -1692,6 +1728,18 @@
       "sha256": "d24b1045b75eefe95d3a2e2b121b48741fff3e7585e4f5a34b4146234d4644fb",
       "source_id": "github-blog",
       "title": "初心者向けGitHub Copilotアプリ：コードベースについてCopilotに学習させる方法"
+    },
+    {
+      "canonical_url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "category": "cloud",
+      "id": "508702bff1ce0b72d01deaf5676027811f1a7f7a813bed95b752df38c4a32db2",
+      "llm_input_truncated": false,
+      "path": "notes/508702bff1ce0b72d01deaf5676027811f1a7f7a813bed95b752df38c4a32db2.md",
+      "processed_at": "2026-12-15T16:04:33.676512+00:00",
+      "published": "2026-12-14",
+      "sha256": "0f9db2121b0abe4e819ddcff90db117bab3a3762c16f6aa10664bf9493d77dc4",
+      "source_id": "cloudflare-security",
+      "title": "Cloudflareがプライバシーポリシーおよびサブスクリプション規約を更新：AI時代への適応と透明性の向上"
     },
     {
       "canonical_url": "https://github.blog/ai-and-ml/should-you-read-the-code-is-rag-dead-and-did-skills-kill-mcp/",
@@ -2136,6 +2184,18 @@
       "sha256": "ad0deffc018237eee03b53a1d9885d7b56f95b07a51c9d6bfd3b4729a61910c6",
       "source_id": "google-research",
       "title": "超伝導研究の疑問に対する大規模言語モデル（LLM）の評価"
+    },
+    {
+      "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "category": "ai-llm",
+      "id": "653e54971a51a2625e16bf8ec7b6d2cfb77876e0b22abd78fc8d063a730525f4",
+      "llm_input_truncated": true,
+      "path": "notes/653e54971a51a2625e16bf8ec7b6d2cfb77876e0b22abd78fc8d063a730525f4.md",
+      "processed_at": "2026-12-15T16:04:38.477501+00:00",
+      "published": "2026-12-15",
+      "sha256": "8963a4c1d9e1583b176914d86166073e17d2db6d2b93fe21d6361bd8feb27ef4",
+      "source_id": "github-blog",
+      "title": "GitHub Copilot Fusionがコーディングエージェントのタスクでエネルギーを削減する方法"
     },
     {
       "canonical_url": "https://github.blog/engineering/architecture-optimization/improving-site-performance-by-shipping-more-css/",
