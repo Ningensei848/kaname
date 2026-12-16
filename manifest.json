@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "3764c897710a482be44a18c2a52806fe631400e73ed61a1f9a066a539f823dca",
+  "dataset_digest": "688e92d1c0960189045b08a44e20d224eed237527c24215a6669c335de8b7baa",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -806,6 +806,18 @@
       "title": "全ユーザー向けセルフマネージドOAuthの提供開始とCloudflareのOAuthエンジンのアップグレード"
     },
     {
+      "canonical_url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "category": "ai-llm",
+      "id": "22baeae2acaddab121aaf9bf0176678e3bc6dc7531dac816558d7d90b2f4735a",
+      "llm_input_truncated": true,
+      "path": "notes/22baeae2acaddab121aaf9bf0176678e3bc6dc7531dac816558d7d90b2f4735a.md",
+      "processed_at": "2026-12-16T09:54:31.380914+00:00",
+      "published": "2026-12-15",
+      "sha256": "51e59f298d0050960a736a0b64923690e14fbf3d4c33984da44c4d2e6bff0d47",
+      "source_id": "google-research",
+      "title": "Google Research 2026年ハイライト：大胆な問いと科学的発見の加速"
+    },
+    {
       "canonical_url": "https://machinelearning.apple.com/research/informative-point-selection",
       "category": "ai-llm",
       "id": "2301407961ec31a952f5298a5631013c5e31e8c305908f8d1817df30027d2609",
@@ -1274,6 +1286,18 @@
       "title": "複数デバイス間でセッションを継続する「Agent Host Protocol」の構築"
     },
     {
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "category": "ai-llm",
+      "id": "3636fd69cf24f4a2565182525b4af3646209ae9b0e6e3994f871e790157e2045",
+      "llm_input_truncated": false,
+      "path": "notes/3636fd69cf24f4a2565182525b4af3646209ae9b0e6e3994f871e790157e2045.md",
+      "processed_at": "2026-12-16T09:54:18.477125+00:00",
+      "published": "2026-12-15",
+      "sha256": "2ef2c273ebaee95843a72c431070a16c6c14b4554ab2f19b1918602562c82d1e",
+      "source_id": "google-deepmind",
+      "title": "Gemini 4が科学者の研究を加速させる仕組み"
+    },
+    {
       "canonical_url": "https://github.blog/engineering/architecture-optimization/building-git-infrastructure-for-agent-scale-development/",
       "category": "cloud",
       "id": "3675e7aeecfebdb82fc4fcd2a31b2c772965e66935c67ae19d5740305f7cfc82",
@@ -1404,6 +1428,18 @@
       "sha256": "add4b4a65c3cb64a71ace078157d76b5fa5efb90fe2edaf8a8f637e76a7013da",
       "source_id": "apple-ml-research",
       "title": "ユーザー作成型パーソナルセンシングシステムにおける存在論的境界の交渉"
+    },
+    {
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "category": "ai-llm",
+      "id": "3f6a545380201fd0ae32165e6abbc709d2dbd748cbfedc508882a7bf727f7bea",
+      "llm_input_truncated": false,
+      "path": "notes/3f6a545380201fd0ae32165e6abbc709d2dbd748cbfedc508882a7bf727f7bea.md",
+      "processed_at": "2026-12-16T09:54:12.906229+00:00",
+      "published": "2026-12-15",
+      "sha256": "558ce6298c71447aae4214c9270e787f33b25c9526d636be4edac33dccf9e976",
+      "source_id": "google-deepmind",
+      "title": "Gemini Decision 2：最先端の決定モデルの発表"
     },
     {
       "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/lyria-3-5/",
@@ -2244,6 +2280,18 @@
       "sha256": "e881095bc87296322c2def5d1f853980c550f7152ea88bf59c356baeffe7317c",
       "source_id": "cloudflare-security",
       "title": "Cloudflare、検証済みボットの継続的なアカウンタビリティを評価する新システムを発表"
+    },
+    {
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "category": "ai-llm",
+      "id": "67cf97b9f83d976b508433c59f1aa929c32c11173fd9c3060863f1c2ddf4ac56",
+      "llm_input_truncated": false,
+      "path": "notes/67cf97b9f83d976b508433c59f1aa929c32c11173fd9c3060863f1c2ddf4ac56.md",
+      "processed_at": "2026-12-16T09:54:24.458776+00:00",
+      "published": "2026-12-15",
+      "sha256": "9c36d3cd14b37a9a41f6d0af8f2f14f1ef8a87522442d8bcf49c254291920944",
+      "source_id": "google-deepmind",
+      "title": "Lyria 4: 音楽生成を共同制作へと進化させるGoogle DeepMindの最新モデル"
     },
     {
       "canonical_url": "https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/",
