@@ -250,3 +250,52 @@ def test_unknown_standard_request_still_allows_existing_batch_result_recovery(ha
     recovered = h.pipeline.run()
     assert recovered.status == 'failed' and recovered.batch_saved == 1
     assert recovered.llm_calls == 0 and len(h.sdk.calls) == len(batch.created) == 1
+
+
+def test_explicit_duplicate_image_recovery_is_read_only_until_applied(harness):
+    from runpy import run_path
+
+    from test_images import ARTICLE, select
+
+    recover = run_path('scripts/recover_standard_images.py')['recover']
+    h = harness
+    select(h, 'summary')
+    h.fetcher.pages['https://example.com/a'] = ARTICLE.replace(
+        b'</article>', b'<figure><img src="/details.png" alt="Details"><figcaption>Details</figcaption></figure></article>'
+    )
+    response = json.loads(h.sdk.text)
+    response['images'].extend([
+        dict(image_id='img-1', after='key_point_1'),
+        dict(image_id='img-2', after='positioning'),
+    ])
+    h.sdk.text = json.dumps(response)
+    run = h.pipeline.run()
+    assert run.status == 'failed'
+    assert run.failures[0]['diagnostics']['image_selection']['duplicate_id_count'] == 1
+    name = h.store.list(PREFIX)[0]
+    request = json.loads(h.store.read(name))
+    before = dict(h.store.data)
+    digest = request['content_sha256']
+
+    preview = recover(h.store, h.app.categories, digest)
+    assert not preview['applied'] and preview['omitted_image_count'] == 1
+    assert h.store.data == before
+
+    h.store.fail_prefix = 'state/index/'
+    with pytest.raises(OSError, match="injected storage failure"):
+        recover(h.store, h.app.categories, digest, apply=True)
+    assert json.loads(h.store.read(name)) == request
+    h.store.fail_prefix = None
+    result = recover(h.store, h.app.categories, digest, apply=True)
+    assert result['applied'] and result['run_id'] == request['run_id']
+    assert json.loads(h.store.read(name)) == dict(request, status='complete')
+    receipt = json.loads(h.store.read(h.store.list('state/receipts/')[0]))
+    assert receipt['usage_run_id'] == request['run_id']
+    assert 'architecture.png' not in receipt['note']
+    assert 'https://example.com/details.png' in receipt['note']
+    assert audit_state(h.store)['status'] == 'success'
+    assert len(h.sdk.calls) == 1
+
+    after = dict(h.store.data)
+    assert recover(h.store, h.app.categories, digest, apply=True)['already_complete']
+    assert h.store.data == after

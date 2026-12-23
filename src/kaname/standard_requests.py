@@ -82,7 +82,7 @@ class StandardRequests:
         record['status'] = 'complete'
         self.write(record)
 
-    def repair_usage(self, record):
+    def repair_usage(self, record, *, apply=True):
         saved = record['usage_record']
         name = 'state/standard-usage/' + record['run_id'] + '.json'
         current = json.loads(self.store.read(name) or b'null')
@@ -97,7 +97,7 @@ class StandardRequests:
                 any(current[key] > saved[key] for key in counts)):
             raise ValueError('conflicting standard request usage totals')
         restored = dict(saved, schema_version=1, pending=False)
-        if current != restored:
+        if apply and current != restored:
             self.store.write(name, encode(restored), 'application/json')
 
     def receipt(self, record, categories, compose_note):
