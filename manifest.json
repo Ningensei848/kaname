@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "688e92d1c0960189045b08a44e20d224eed237527c24215a6669c335de8b7baa",
+  "dataset_digest": "179e9715eb504df7f93d53c51fba25d4c307e5b638b4a58b1ee961e0fa8a0e8a",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -576,6 +576,18 @@
       "sha256": "7f466ad108da369cd447a62305b56c279c10347b3cc93577442049c3035b0ee6",
       "source_id": "microsoft-research",
       "title": "生物学の複雑性に対応するAI研究システム「Project Quine」の発表"
+    },
+    {
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "category": "ai-llm",
+      "id": "1901dcb1943e8c7cb2a93ce7d6ad5542eff73493501baeaf369fdb2563c50305",
+      "llm_input_truncated": false,
+      "path": "notes/1901dcb1943e8c7cb2a93ce7d6ad5542eff73493501baeaf369fdb2563c50305.md",
+      "processed_at": "2026-12-17T02:28:37.968023+00:00",
+      "published": "2026-12-16",
+      "sha256": "c50e6c42b6a45b1b74ebe1c78b835bb5725433aad44d8f2bb36bbc6a12f403c5",
+      "source_id": "google-deepmind",
+      "title": "Google DeepMind、リアルタイムの音声・映像対話を実現する「Gemini Live 1」および「Gemini Live Duplex 1」を発表"
     },
     {
       "canonical_url": "https://engineering.fb.com/2026/08/24/networking-traffic/mtia-300-meta-training-chip-built-in-nics/",
@@ -2174,6 +2186,18 @@
       "title": "Cloudflareがドメイン単位のポスト量子暗号の可視化ツールを導入"
     },
     {
+      "canonical_url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "category": "cloud",
+      "id": "6261a24fdb9538ee837b0528e31642f98feb379725893967ea19b882138b7aef",
+      "llm_input_truncated": true,
+      "path": "notes/6261a24fdb9538ee837b0528e31642f98feb379725893967ea19b882138b7aef.md",
+      "processed_at": "2026-12-17T02:28:19.683731+00:00",
+      "published": "2026-12-16",
+      "sha256": "d48d252be8b6916ae7bacbbae749b803eba16744a1617d456e558b0a53fd387e",
+      "source_id": "cloudflare-security",
+      "title": "2026年インターネット総括：Cloudflare Radarが明かすトラフィック、AIエージェント、衛星通信の動向"
+    },
+    {
       "canonical_url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "category": "ai-llm",
       "id": "6476d4ceab2b9d6682efbe83eea863d73762479115f006a703937186284d05b4",
@@ -2486,6 +2510,18 @@
       "title": "Sequential Attention：精度を犠牲にせずにAIモデルをよりスリムかつ高速にする手法"
     },
     {
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "category": "cybersecurity",
+      "id": "72e467152d20a8e02be436da750a221ce38bda6079f77afd922e6a6c7a5ddafd",
+      "llm_input_truncated": true,
+      "path": "notes/72e467152d20a8e02be436da750a221ce38bda6079f77afd922e6a6c7a5ddafd.md",
+      "processed_at": "2026-12-17T02:28:31.230833+00:00",
+      "published": "2026-12-16",
+      "sha256": "53c3df1d50e1d80be12242c7c3012eeb63a1d72b70bc10c27a332aec376d840e",
+      "source_id": "google-deepmind",
+      "title": "Gemini Titaniumによる最先端のサイバー防御の推進"
+    },
+    {
       "canonical_url": "https://blog.cloudflare.com/pq-your-domain/",
       "category": "cybersecurity",
       "id": "737988bf1871d39ac5df7e9ef2e2eb939cd4de8ff285cbfc7431d9466612acd3",
@@ -2652,6 +2688,18 @@
       "sha256": "d8d5d780d30650f4a7207bebcee5c15211688b60a9c91da10f9fade936533dc6",
       "source_id": "google-deepmind",
       "title": "Google DeepMindが「Gemini 4 Neon」を発表：高速かつ高効率なフロンティア級AIモデル"
+    },
+    {
+      "canonical_url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+      "category": "ai-llm",
+      "id": "7b7fe1a99df7da98d9b7013185bda08ac80c92e1a72ab8821d241ae83d16bee2",
+      "llm_input_truncated": false,
+      "path": "notes/7b7fe1a99df7da98d9b7013185bda08ac80c92e1a72ab8821d241ae83d16bee2.md",
+      "processed_at": "2026-12-17T02:28:47.042889+00:00",
+      "published": "2026-12-16",
+      "sha256": "ee05d84ddc9ce1a8e749818468fff176f013cea81d2bb6884deb53404b46b22c",
+      "source_id": "apple-ml-research",
+      "title": "PhotoPeel: 写真を複数のレイヤーに分解する手法"
     },
     {
       "canonical_url": "https://engineering.fb.com/2026/10/15/developer-tools/sapienz-issta-2026-impact-paper-award-meta/",
@@ -3012,6 +3060,18 @@
       "sha256": "25b09ee856e72c729a013f7ce930a8e058ab03cbf438d7d7a6dd40427502bac2",
       "source_id": "google-research",
       "title": "都市の言語を学ぶS2Vec：現代世界のマッピング"
+    },
+    {
+      "canonical_url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "category": "cloud",
+      "id": "84ec014f0fa10375531527f81c35305c90db68e8be36e78c15fef9c587a56779",
+      "llm_input_truncated": true,
+      "path": "notes/84ec014f0fa10375531527f81c35305c90db68e8be36e78c15fef9c587a56779.md",
+      "processed_at": "2026-12-17T02:28:14.169284+00:00",
+      "published": "2026-12-16",
+      "sha256": "959b7a3a859ac86f5bec991b82202a4f316735c8fd994c0b7e5931c7570dc8f7",
+      "source_id": "cloudflare-security",
+      "title": "Cloudflare Workersの新しいOIDCバインディングでトークン漏洩を防ぐ"
     },
     {
       "canonical_url": "https://research.google/blog/towards-a-quantum-computer-that-learns-from-its-errors/",
@@ -3914,6 +3974,18 @@
       "title": "Cloudflareの1.1.1.1がNIST標準の耐量子DNSSEC署名アルゴリズムML-DSA-44の検証をサポート開始"
     },
     {
+      "canonical_url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+      "category": "ai-llm",
+      "id": "abcab4df972d1f0fe36d43ce920818d621d08dcc824ce72fc8a599e37fb2a7b7",
+      "llm_input_truncated": true,
+      "path": "notes/abcab4df972d1f0fe36d43ce920818d621d08dcc824ce72fc8a599e37fb2a7b7.md",
+      "processed_at": "2026-12-17T02:28:42.293870+00:00",
+      "published": "2026-12-17",
+      "sha256": "2cfc79c727621e1935b41a0e59627b4a0d19f0da1c81be394d7ccd73d4cc1f8e",
+      "source_id": "meta-engineering",
+      "title": "Metaにおける非構造化データの匿名化フレームワークの解説"
+    },
+    {
       "canonical_url": "https://blog.cloudflare.com/containers-cross-tenant-vulnerability/",
       "category": "cybersecurity",
       "id": "abe92ec9110cf1653261577a7e83324a97783fa520a14b9be39486f23dc0ea96",
@@ -4272,6 +4344,18 @@
       "sha256": "46881d205687acd480b29b427fc686273e5d644f59826ef8a21caf164c8d2712",
       "source_id": "google-research",
       "title": "Antigravityの/teamworkとGemini 4による科学・エンジニアリングの進展"
+    },
+    {
+      "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "category": "ai-llm",
+      "id": "ba6a2d5c9cb697cf754b60d6c5f1288e4fa843c1f41b96c9d8d7dfcb3b85ce6b",
+      "llm_input_truncated": true,
+      "path": "notes/ba6a2d5c9cb697cf754b60d6c5f1288e4fa843c1f41b96c9d8d7dfcb3b85ce6b.md",
+      "processed_at": "2026-12-17T02:28:24.629396+00:00",
+      "published": "2026-12-16",
+      "sha256": "e1b7d76cf56b7aaaa04e2c8991e4193db6e9d7d1ffd138d552fbfd0ee6c78f0f",
+      "source_id": "github-blog",
+      "title": "GitHub Copilotの評価機能（evals）を活用してスキルをより効果的にする方法"
     },
     {
       "canonical_url": "https://research.google/blog/separating-natural-forests-from-other-tree-cover-with-ai-for-deforestation-free-supply-chains/",
@@ -4824,6 +4908,18 @@
       "sha256": "30dd3870264e0b210ca14e28aa3bc004430350936ac10e657f941c4abfa28c17",
       "source_id": "cloudflare-security",
       "title": "Cloudflare WAFがphpAfterShellやその他の重大なPHPの脆弱性からどのように保護するか"
+    },
+    {
+      "canonical_url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "category": "ai-llm",
+      "id": "d6938dc7368d2551255f27ad0b01982739405fd651a9895efff0dc272220d720",
+      "llm_input_truncated": false,
+      "path": "notes/d6938dc7368d2551255f27ad0b01982739405fd651a9895efff0dc272220d720.md",
+      "processed_at": "2026-12-17T02:28:51.750696+00:00",
+      "published": "2026-12-16",
+      "sha256": "97e66dfd3d972f7e1c575bbf08c1e0bb50251576c1e237c179522ed246e989ae",
+      "source_id": "google-research",
+      "title": "Google Research、感染症対策と事前対応を強化する「Outbreak Resilience」イニシアチブを発表"
     },
     {
       "canonical_url": "https://github.blog/ai-and-ml/github-copilot/when-chat-is-the-wrong-ui/",
