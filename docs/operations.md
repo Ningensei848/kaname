@@ -323,6 +323,22 @@ Actionsでも `retry_standard_content=<hash>`、`collection_mode=standard`、`ma
 
 APIとGCSを一体でcommitしたり、API側の厳密なexactly-once課金を保証したりする機構ではありません。生成直後に応答を保存できなかった場合は復元不能で、再試行には二重課金の可能性が残ります。実Vaultや生成設定の既定値を変更しません。
 
+### 重複画像のある保存済み standard 応答を復旧する
+
+構造検証を通った保存済み応答で、同じ候補画像が複数回指定されている場合に使います。
+重複した画像の全配置を除き、残りの画像、要約、元の利用記録は保持します。
+対象を `standard-status` の content hash で指定します。
+
+```bash
+python scripts/recover_standard_images.py <content-hash>          # 読取りと構成の検証
+python scripts/recover_standard_images.py <content-hash> --apply  # receipt / Note / index を保存
+python -m kaname audit-state
+```
+
+`--apply` は通常 writer と重ならない時間に実行します。元の応答は消去せず、既存データに
+競合があれば停止します。どちらのモードも記事取得、Batch 回収、Gemini 呼出しを行いません。
+公開は監査成功後に日次 Workflow の `publish_only=true` を指定します。
+
 ## 実測usageと予算
 
 ```bash
