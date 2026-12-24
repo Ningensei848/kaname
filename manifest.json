@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "179e9715eb504df7f93d53c51fba25d4c307e5b638b4a58b1ee961e0fa8a0e8a",
+  "dataset_digest": "18c558e778a12c50eaeb95a67097d331099b14ca7b82ee3a523af3265d008aee",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -168,6 +168,18 @@
       "sha256": "e507d4f75d91adfd237dfe779484d2584307163b6fc6b916463977ee28ad84e8",
       "source_id": "google-deepmind",
       "title": "AIを活用した科学と教育によるインドでの発見の加速"
+    },
+    {
+      "canonical_url": "https://blog.cloudflare.com/autonomous-waf/",
+      "category": "cybersecurity",
+      "id": "082a3d75e8caf61fdb357a65af2932c542b8cf5c3e69c01565a4c10d0a4a70c2",
+      "llm_input_truncated": false,
+      "path": "notes/082a3d75e8caf61fdb357a65af2932c542b8cf5c3e69c01565a4c10d0a4a70c2.md",
+      "processed_at": "2026-12-24T02:41:42.614151+00:00",
+      "published": "2026-12-22",
+      "sha256": "fe5efe357e7114f669d2b17b910709ebd9d8e4e15c73410c399ff00bf66f540a",
+      "source_id": "cloudflare-security",
+      "title": "Cloudflare、トラフィックのパターンからステートフルな攻撃やスキャンを検知する「Autonomous WAF」を発表"
     },
     {
       "canonical_url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
@@ -1106,6 +1118,18 @@
       "title": "Google DeepMind、Veo 3.1の「Ingredients to Video」を発表：一貫性、創造性、制御性の向上"
     },
     {
+      "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "category": "ai-llm",
+      "id": "2ca2502fcee266dc717bb11e0b56b4ea858a1b9964b987bf07cf76c33341926f",
+      "llm_input_truncated": true,
+      "path": "notes/2ca2502fcee266dc717bb11e0b56b4ea858a1b9964b987bf07cf76c33341926f.md",
+      "processed_at": "2026-12-24T02:41:58.672465+00:00",
+      "published": "2026-12-22",
+      "sha256": "b7521dbf7a0e4c001d536eee54f610e57dbe8f71c115b7ea0bc994bf69e16318",
+      "source_id": "github-blog",
+      "title": "GitHub社が開発した自己改善型データ分析エージェントQubot：2つの自動学習ループの仕組み"
+    },
+    {
       "canonical_url": "https://research.google/blog/coherent-long-form-video-generation/",
       "category": "ai-llm",
       "id": "2d2736001f9b85b07f9d6dd00be27b831ed299d64c1094635d1d4983e3e41f48",
@@ -1128,6 +1152,18 @@
       "sha256": "3a24d6ca29d811e11f8e6eb4e85a47e4d9805a56ca24689539a07bf632beae21",
       "source_id": "google-deepmind",
       "title": "Gemini Robotics 2：ロボットに全身の知性と協調性をもたらす新モデル"
+    },
+    {
+      "canonical_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "category": "cybersecurity",
+      "id": "2df0acea673e4a04b32a09faa3caf0f5b1d80132e04210257b9eb396bfc152ce",
+      "llm_input_truncated": false,
+      "path": "notes/2df0acea673e4a04b32a09faa3caf0f5b1d80132e04210257b9eb396bfc152ce.md",
+      "processed_at": "2026-12-24T02:42:23.358678+00:00",
+      "published": "2026-12-22",
+      "sha256": "79f3978aafc4bc1aba73616e37b46b624336edad254e60ec88d9ad5855a2fe3f",
+      "source_id": "google-deepmind",
+      "title": "AIエージェントのリアルタイムセキュリティ監視：Google DeepMindのセキュリティオーバーサイトエージェント"
     },
     {
       "canonical_url": "https://machinelearning.apple.com/research/code-switching-detection",
@@ -1200,6 +1236,30 @@
       "sha256": "251c50ce1fd4ef0c6af2db22cdbe7148cedfee6c6c84378ede4ad3dca4fd55a5",
       "source_id": "google-deepmind",
       "title": "Gemma 4: 高性能かつオープンな新世代AIモデルの発表"
+    },
+    {
+      "canonical_url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "category": "ai-llm",
+      "id": "329c7e0476f5bfb9d44e93cc269335a4ef60a4391add36b410bb08aa7e1b735a",
+      "llm_input_truncated": false,
+      "path": "notes/329c7e0476f5bfb9d44e93cc269335a4ef60a4391add36b410bb08aa7e1b735a.md",
+      "processed_at": "2026-12-24T02:43:17.691515+00:00",
+      "published": "2026-12-23",
+      "sha256": "c7c8366085ff8a8e5702635dab24ff3a0f9c64ea7a25ce8714e751987ac0828f",
+      "source_id": "google-research",
+      "title": "Google Researchが発表：生NMRスペクトルを正確な分子構造へ変換するエージェント型AIシステム"
+    },
+    {
+      "canonical_url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "category": "cybersecurity",
+      "id": "331c1da76516f731b7a809f9f0ded91c8a607e3ee9c67c5fd65450568892e425",
+      "llm_input_truncated": false,
+      "path": "notes/331c1da76516f731b7a809f9f0ded91c8a607e3ee9c67c5fd65450568892e425.md",
+      "processed_at": "2026-12-24T02:41:53.079583+00:00",
+      "published": "2026-12-21",
+      "sha256": "5c901082bf3979d9c6d5624937ddaf1295439616967ca06d6de74bf1a8ad1dbd",
+      "source_id": "cloudflare-security",
+      "title": "Cloudflareがグローバルレートリミティングを発表、全世界のデータセンター間でトラフィックを同期"
     },
     {
       "canonical_url": "https://research.google/blog/thinking-to-recall-how-reasoning-unlocks-parametric-knowledge-in-llms/",
@@ -1344,6 +1404,18 @@
       "sha256": "6890dce79ba9032f9cffb12a85b1ca1819bfdfb9b3aabe571768f1d9bfc5b39f",
       "source_id": "cloudflare-security",
       "title": "Cloudflare、完全なポスト量子移行を2027年に前倒しへ"
+    },
+    {
+      "canonical_url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+      "category": "ai-llm",
+      "id": "3817e3839aa8cb7b10ecf7c804643a20395d9135c8378a8f47bd9d558c80fa2c",
+      "llm_input_truncated": false,
+      "path": "notes/3817e3839aa8cb7b10ecf7c804643a20395d9135c8378a8f47bd9d558c80fa2c.md",
+      "processed_at": "2026-12-24T02:42:47.374832+00:00",
+      "published": "2026-12-17",
+      "sha256": "1775dadef70f852a9a55df60e51487c568279a45b510b680871507192ce03149",
+      "source_id": "apple-ml-research",
+      "title": "専門家の共活性化を活用した推測デコードによる効率的なMixture-of-Experts"
     },
     {
       "canonical_url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
@@ -1766,6 +1838,18 @@
       "title": "Knack: 固定オプションおよびランキングタスク向けのサンプル効率の高いオンザジョブ学習"
     },
     {
+      "canonical_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "category": "ai-llm",
+      "id": "5028e7f904ef213183644a1b63436e2ecf6817369d7d1f25ece7089dd72b7aa4",
+      "llm_input_truncated": true,
+      "path": "notes/5028e7f904ef213183644a1b63436e2ecf6817369d7d1f25ece7089dd72b7aa4.md",
+      "processed_at": "2026-12-24T02:42:08.578861+00:00",
+      "published": "2026-12-17",
+      "sha256": "10b9771a4c9377f0d2d8b9adf700e273cc278ba63ea7cc4cea1e94e8caf9a226",
+      "source_id": "github-blog",
+      "title": "GitHub Copilot Fusionのモデル選定の仕組みとGitHub Copilot DayのQ&Aまとめ"
+    },
+    {
       "canonical_url": "https://github.blog/ai-and-ml/github-copilot/github-copilot-app-for-beginners-how-to-teach-copilot-about-your-codebase/",
       "category": "ai-llm",
       "id": "505a78cb1531fe4f4de4401d9e1993193700c29e637b692ded5fbc4f8863b99b",
@@ -1824,6 +1908,18 @@
       "sha256": "1cf602fd7c627b9995a5e2c902717b8c3195097d0a48387f93ac03605b3d1500",
       "source_id": "google-deepmind",
       "title": "Gemini 3.5 Live Translateによる流暢で自然な音声翻訳"
+    },
+    {
+      "canonical_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "category": "software-development",
+      "id": "51522ef4974b0617a861d28f105919c64fb6f317b4e0f5c6b52ae0c6c67f2a01",
+      "llm_input_truncated": true,
+      "path": "notes/51522ef4974b0617a861d28f105919c64fb6f317b4e0f5c6b52ae0c6c67f2a01.md",
+      "processed_at": "2026-12-24T02:42:13.273139+00:00",
+      "published": "2026-12-21",
+      "sha256": "326825d8a4b6e7dc4ba8f81cb3418d203135182f91f31855138c7a9ea1714362",
+      "source_id": "github-blog",
+      "title": "Git 2.98のハイライト：大規模リポジトリのプッシュ高速化とGit 3.0への準備"
     },
     {
       "canonical_url": "https://research.google/blog/teaching-llms-to-reason-like-bayesians/",
@@ -1980,6 +2076,18 @@
       "sha256": "6ff221e6444e08829b8f2357ab71f9149d9991b79d2beba4a03dbc04cbc6b333",
       "source_id": "google-deepmind",
       "title": "Google DeepMind、最先端のフロンティアAIモデル「Gemini 4 Carbon」の提供を開始"
+    },
+    {
+      "canonical_url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+      "category": "cybersecurity",
+      "id": "57a5e94abd7b8db5cdef272e110e4bd673de13e1b20fcbd24d65af417e4d46c3",
+      "llm_input_truncated": false,
+      "path": "notes/57a5e94abd7b8db5cdef272e110e4bd673de13e1b20fcbd24d65af417e4d46c3.md",
+      "processed_at": "2026-12-24T02:42:37.770285+00:00",
+      "published": "2026-12-21",
+      "sha256": "3c73eebc0454404b49cf28c6358bf35dba36be05725a8dd17a7c5b74efe0d61c",
+      "source_id": "meta-engineering",
+      "title": "Metaがポスト量子暗号（PQC）への移行を加速：2027年末までの完了を目指す"
     },
     {
       "canonical_url": "https://research.google/blog/waxal-a-large-scale-open-resource-for-african-language-speech-technology/",
@@ -2522,6 +2630,18 @@
       "title": "Gemini Titaniumによる最先端のサイバー防御の推進"
     },
     {
+      "canonical_url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "category": "ai-llm",
+      "id": "732f5af9f669994a30eed789b2126f2eca4656aa1f9e7207659e9fdb4b94dc79",
+      "llm_input_truncated": false,
+      "path": "notes/732f5af9f669994a30eed789b2126f2eca4656aa1f9e7207659e9fdb4b94dc79.md",
+      "processed_at": "2026-12-24T02:43:07.514730+00:00",
+      "published": "2026-12-22",
+      "sha256": "9cac98b87a34a3d1987a8ee6f63d8c2996c73f7841cedcb22889aae495c4fc20",
+      "source_id": "google-research",
+      "title": "Google Shoppingにおける埋め込み不要のトピック発見と差分プライバシー"
+    },
+    {
       "canonical_url": "https://blog.cloudflare.com/pq-your-domain/",
       "category": "cybersecurity",
       "id": "737988bf1871d39ac5df7e9ef2e2eb939cd4de8ff285cbfc7431d9466612acd3",
@@ -2702,6 +2822,18 @@
       "title": "PhotoPeel: 写真を複数のレイヤーに分解する手法"
     },
     {
+      "canonical_url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+      "category": "ai-llm",
+      "id": "7c44f26d398fed9cfe98a4a88fd474e0450ac12c30934ed3f4179d811fbd5534",
+      "llm_input_truncated": false,
+      "path": "notes/7c44f26d398fed9cfe98a4a88fd474e0450ac12c30934ed3f4179d811fbd5534.md",
+      "processed_at": "2026-12-24T02:42:56.765134+00:00",
+      "published": "2026-12-18",
+      "sha256": "465c8bd48819e0b04c666ee3c26f88e4c847f42dbe84851e58b9b4aa90f05a8f",
+      "source_id": "apple-ml-research",
+      "title": "音声専用言語モデルにおけるスケーリング則"
+    },
+    {
       "canonical_url": "https://engineering.fb.com/2026/10/15/developer-tools/sapienz-issta-2026-impact-paper-award-meta/",
       "category": "software-development",
       "id": "7c8155ddda99e7510d998f31e30dfb64646d3641fbe45a18bf8b82f27c913796",
@@ -2880,6 +3012,18 @@
       "sha256": "35d63b6c07570270e6d2430d932bfc9997402d4a870de8f7b897620ea4361755",
       "source_id": "github-blog",
       "title": "GitHub CLI拡張機能「gh secure」で公開リポジトリのセキュリティ設定を2分で有効化する方法"
+    },
+    {
+      "canonical_url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "category": "cybersecurity",
+      "id": "7f7585ae14bbf075142944a784243c057c8943060124a702797f9957975dee84",
+      "llm_input_truncated": false,
+      "path": "notes/7f7585ae14bbf075142944a784243c057c8943060124a702797f9957975dee84.md",
+      "processed_at": "2026-12-24T02:43:23.114149+00:00",
+      "published": "2026-12-18",
+      "sha256": "a6e258fa3c63162c810a82caf9f757f6932a7c92878b49ba9b8dceda72a94b0a",
+      "source_id": "google-research",
+      "title": "欧州の検索データ共有義務付けがユーザーのプライバシーを脅かす理由"
     },
     {
       "canonical_url": "https://www.microsoft.com/en-us/research/blog/one-year-in-how-microsoft-research-asia-singapore-is-advancing-research-partnership-and-talent-for-real-world-impact/",
@@ -3278,6 +3422,18 @@
       "title": "Octoverse 2026年レポート：エージェントの活用によりコミット数とプッシュ数が過去最高を記録"
     },
     {
+      "canonical_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "category": "cybersecurity",
+      "id": "8c6956d59dfecf9dac4b1647a9800304a10421bf8322ed9b77c1b557aefecbfb",
+      "llm_input_truncated": true,
+      "path": "notes/8c6956d59dfecf9dac4b1647a9800304a10421bf8322ed9b77c1b557aefecbfb.md",
+      "processed_at": "2026-12-24T02:42:18.481832+00:00",
+      "published": "2026-12-18",
+      "sha256": "22eda69718b264437a8cd6cc5207b7871c6f0690d806b46e56d2306fc46dd39c",
+      "source_id": "github-blog",
+      "title": "GitHub Code ScanningへのカスタムCodeQLクエリの追加方法"
+    },
+    {
       "canonical_url": "https://research.google/blog/google-research-2025-bolder-breakthroughs-bigger-impact/",
       "category": "ai-llm",
       "id": "8d74604c51c39b12f1782ac2d5db963a1548775dfa2f94cd85035836fa4032fd",
@@ -3552,6 +3708,18 @@
       "sha256": "db886a8c3ea36055d9c2837f10c4b27e4f18655afd6472622a2d022185e8bcb7",
       "source_id": "google-research",
       "title": "JAX-Privacy：JAXを活用した大規模な差分プライバシー機械学習ツールキット"
+    },
+    {
+      "canonical_url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "category": "ai-llm",
+      "id": "98caff6629ad7e46de590f2fe395a9189eb26bb16435f0c5275ea888f8e0008a",
+      "llm_input_truncated": false,
+      "path": "notes/98caff6629ad7e46de590f2fe395a9189eb26bb16435f0c5275ea888f8e0008a.md",
+      "processed_at": "2026-12-24T02:43:12.499817+00:00",
+      "published": "2026-12-18",
+      "sha256": "12626c950fad0fe9f4f599b4f4f7b7cdb7f981927d56f59e81b1358d42c37b86",
+      "source_id": "google-research",
+      "title": "Geminiを活用した数学的証明の発見：数論・ゲーム理論・組合せ論におけるブレークスルー"
     },
     {
       "canonical_url": "https://engineering.fb.com/2026/10/27/security/privacylib/",
@@ -3888,6 +4056,18 @@
       "sha256": "2671b6ab289e32e6d5b535f538193a42e2c6deb9a7fa2b72ae6b1cc324be4cd8",
       "source_id": "apple-ml-research",
       "title": "統計的に最適でほぼ線形時間な仮説選択"
+    },
+    {
+      "canonical_url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "category": "cybersecurity",
+      "id": "a7c7228df82d51bb756cdc1454cb290395f3e377b5464c591da0155e4c2a33a0",
+      "llm_input_truncated": true,
+      "path": "notes/a7c7228df82d51bb756cdc1454cb290395f3e377b5464c591da0155e4c2a33a0.md",
+      "processed_at": "2026-12-24T02:41:48.286845+00:00",
+      "published": "2026-12-22",
+      "sha256": "8dbca29bf9f919c767f61296aa424bf09a32a299334280653d02c8e13fa537b6",
+      "source_id": "cloudflare-security",
+      "title": "AIを活用したサイバー攻撃の急増と最前線からの防御教訓"
     },
     {
       "canonical_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
@@ -4946,6 +5126,18 @@
       "title": "効率的なRAGのための高速検索：Appleによる学習済みサポート関数を用いた最大内積探索の効率化"
     },
     {
+      "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "category": "ai-llm",
+      "id": "d8a64608ccc57b43506cbb39ac413577de466af687d725a6fd954de32f1b08e5",
+      "llm_input_truncated": true,
+      "path": "notes/d8a64608ccc57b43506cbb39ac413577de466af687d725a6fd954de32f1b08e5.md",
+      "processed_at": "2026-12-24T02:42:32.615769+00:00",
+      "published": "2026-12-08",
+      "sha256": "045c2f3045582598f73089436976df4f4ba6139fa5b65adf7bbba9bd2402ef87",
+      "source_id": "google-deepmind",
+      "title": "Google DeepMind、高速・高効率な新モデル「Gemini Helium」を発表"
+    },
+    {
       "canonical_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
       "category": "ai-llm",
       "id": "d8d8d3636bf0539eeecc50ef85198218eaeff21fd729bcba481fe16deba7586e",
@@ -5246,6 +5438,30 @@
       "title": "Cloudflareがパブリック認証局（CA）への参入を表明、インターネット全体の信頼性と耐量子暗号に対応へ"
     },
     {
+      "canonical_url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "category": "ai-llm",
+      "id": "e8a2708c95b42aea19a681327179d619f4ff4971b6731129526cad109cc964fe",
+      "llm_input_truncated": false,
+      "path": "notes/e8a2708c95b42aea19a681327179d619f4ff4971b6731129526cad109cc964fe.md",
+      "processed_at": "2026-12-24T02:43:01.816326+00:00",
+      "published": "2026-12-18",
+      "sha256": "a1203067de54fc6a9c6509b8c886bd04ca0944c850872dce980b5c42add3fa17",
+      "source_id": "google-research",
+      "title": "Google Research、専門家向けAIモデル構築を自動化する「Model Specializer」を発表"
+    },
+    {
+      "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "category": "ai-llm",
+      "id": "e8b3a35f8082cda7594287bf680acc0fb7fe63b655063ce81117f663188a5554",
+      "llm_input_truncated": true,
+      "path": "notes/e8b3a35f8082cda7594287bf680acc0fb7fe63b655063ce81117f663188a5554.md",
+      "processed_at": "2026-12-24T02:42:03.779901+00:00",
+      "published": "2026-12-21",
+      "sha256": "d304ffcff12443814870e2bffe3d325f1af6171b36e3c75435beee3f44b74c90",
+      "source_id": "github-blog",
+      "title": "GitHub従業員が毎日使っているCopilotスキル"
+    },
+    {
       "canonical_url": "https://research.google/blog/evaluating-alignment-of-behavioral-dispositions-in-llms/",
       "category": "ai-llm",
       "id": "e94b933fd023ad7b9fc7fbc0c35b50d4d3e91d2b5333c411c867e497ab4d6e02",
@@ -5256,6 +5472,18 @@
       "sha256": "dd744e18190fdf9a64b69bbec018c812e8abfac05776273d5d7ac57448ba71fe",
       "source_id": "google-research",
       "title": "LLMにおける行動性向の整合性評価"
+    },
+    {
+      "canonical_url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+      "category": "ai-llm",
+      "id": "e9ca3823f092cbf12994a7e6f63dffe3f751af8200249974a800ade42871daf2",
+      "llm_input_truncated": false,
+      "path": "notes/e9ca3823f092cbf12994a7e6f63dffe3f751af8200249974a800ade42871daf2.md",
+      "processed_at": "2026-12-24T02:42:42.596749+00:00",
+      "published": "2026-12-22",
+      "sha256": "2ed2410275da63a2b0cc2a23c13bef44d29d758205616c3bdb3fd524d4c0cb71",
+      "source_id": "apple-ml-research",
+      "title": "It Takes Two to Match: 強化学習を用いた生成型リトリーバーの共進化フレームワークCoGR"
     },
     {
       "canonical_url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
@@ -5772,6 +6000,18 @@
       "sha256": "d53b053d39c3cb793bd35c802765927996ea7b9afcda4de3b50ae97f88b8217b",
       "source_id": "google-research",
       "title": "量子コンピュータによる量子測定文脈性（コンテクチュアリティ）の実証とスケーラビリティの検証"
+    },
+    {
+      "canonical_url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+      "category": "ai-llm",
+      "id": "ffdb1bbf7c7514d721f462629bba1ea96100680a70358fba7d3c90c9786c6695",
+      "llm_input_truncated": false,
+      "path": "notes/ffdb1bbf7c7514d721f462629bba1ea96100680a70358fba7d3c90c9786c6695.md",
+      "processed_at": "2026-12-24T02:42:52.082505+00:00",
+      "published": "2026-12-17",
+      "sha256": "dcaab3db0009243e4e6ad4be0496b1249c14c0fa42c705c44538590ca6a13c8e",
+      "source_id": "apple-ml-research",
+      "title": "テーストと意図の融合：Apple Music検索における関連性ゲート付きパーソナライゼーション"
     }
   ],
   "schema_version": 1
