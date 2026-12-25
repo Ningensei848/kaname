@@ -313,6 +313,8 @@ python -m kaname standard-status --state-dir local-snapshot
 
 `legacy_pending_runs`は記事hashを特定できない旧保留usageの元run IDです。`reserved`はAPI側の成否不明、`response`は応答保存済みでreceipt未確定です。原則は保存障害を解消して無課金の復旧を試します。schema/画像選択不正の応答は自動補正/自動再生成しません。旧usage予約だけが残り記事hashを特定できない場合も、履歴を確認するまで停止します。
 
+画像候補IDと配置を検証した上で、同じ画像が複数回指定された場合は最初の配置を採用します。保存済みの応答にも同じ規則でreceiptを組み立てられます。
+
 追加課金を明示的に許容して再試行する場合だけ、対象hashと1件・費用上限を指定します。対象以外の記事を生成せず、LLM通信retryは0にします。旧予約/応答は `state/standard-request-history/` へ保全し、元runのusageや不明課金を消しません。この操作には記事HTTP・有料生成・GCS更新があります。
 
 ```bash

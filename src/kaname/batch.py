@@ -242,7 +242,8 @@ class BatchManager:
                                                          image_candidates=item.get('image_candidates', ()))
                         outcome['image_observation'] = dict(
                             candidate_count=len(item.get('image_candidates', ())),
-                            selected_count=len(enrichment.images), input_truncated=item['truncated'])
+                            selected_count=len({image.image_id for image in enrichment.images}),
+                            input_truncated=item['truncated'])
                     except Exception as exc:
                         outcome['error']=type(exc).__name__
                         outcome['diagnostics']=failure_diagnostics(

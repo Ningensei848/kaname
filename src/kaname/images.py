@@ -96,10 +96,13 @@ def selected_images(enrichment, candidates):
     by_id = {candidate["image_id"]: candidate for candidate in candidates}
     result, seen = [], set()
     for selection in enrichment.images:
-        if (selection.image_id not in by_id or selection.image_id in seen or
+        if (selection.image_id not in by_id or
                 (selection.after.startswith("key_point_") and
                  int(selection.after[-1]) > len(enrichment.key_points))):
             raise ValueError("invalid_image_selection")
+        # Keep the first valid placement when the model repeats a source image.
+        if selection.image_id in seen:
+            continue
         candidate = by_id[selection.image_id]
         result.append(dict(image_id=selection.image_id, url=image_url(candidate["url"]),
                            alt=candidate["alt"], after=selection.after))

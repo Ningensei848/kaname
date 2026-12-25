@@ -188,6 +188,34 @@ def test_invalid_llm_image_selection_keeps_usage_without_publishing(harness, ima
     assert not h.store.list('notes/')
 
 
+@pytest.mark.parametrize('recover', [False, True])
+def test_standard_keeps_first_placement_for_repeated_image(harness, recover):
+    h = harness
+    select(h, 'summary')
+    payload = json.loads(h.sdk.text)
+    payload['images'].append(dict(image_id='img-1', after='positioning'))
+    h.sdk.text = json.dumps(payload)
+    if recover:
+        h.store.fail_prefix = 'state/receipts/'
+        first = h.pipeline.run()
+        assert first.status == 'failed' and first.saved == 0 and first.llm_calls == 1
+        h.store.fail_prefix = None
+        h.app.llm.max_calls_per_run = 0
+        result = h.pipeline.run()
+        assert result.recovered == 1 and result.llm_calls == 0
+    else:
+        result = h.pipeline.run()
+        assert result.saved == result.llm_calls == 1
+        assert result.image_observations['selected'] == 1
+    assert result.status == 'success' and len(h.sdk.calls) == 1
+    row = State(h.store).rows[0]
+    note = h.store.read(row['note_object']).decode()
+    images = yaml.safe_load(note.split('---', 2)[1])['article_images']
+    assert [(image['image_id'], image['after']) for image in images] == [('img-1', 'summary')]
+    assert note.count(image_block(images[0])) == 1
+    assert h.pipeline.run().llm_calls == 0
+
+
 def test_export_rejects_moved_or_unregistered_image(harness, tmp_path):
     h = harness
     select(h)
