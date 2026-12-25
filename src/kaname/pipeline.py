@@ -227,7 +227,8 @@ class Pipeline:
                                                 input_char_limit=self.app.llm.max_input_chars,
                                                 usage_run_id=report.run_id, compose_note=compose,
                                                 image_candidates=images)
-                        report.observe_images(len(images), len(enrichment.images), truncated)
+                        report.observe_images(len(images),
+                                              len({image.image_id for image in enrichment.images}), truncated)
                         stage = "receipt_save"
                         self.store.write(f"state/receipts/{ch}.json", json.dumps(receipt, ensure_ascii=False).encode("utf-8"), "application/json")
                         stage = 'standard_response_save'

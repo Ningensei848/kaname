@@ -188,6 +188,23 @@ def test_invalid_llm_image_selection_keeps_usage_without_publishing(harness, ima
     assert not h.store.list('notes/')
 
 
+def test_standard_keeps_first_placement_for_repeated_image(harness):
+    h = harness
+    select(h, 'summary')
+    payload = json.loads(h.sdk.text)
+    payload['images'].append(dict(image_id='img-1', after='positioning'))
+    h.sdk.text = json.dumps(payload)
+    result = h.pipeline.run()
+    assert result.status == 'success' and result.saved == result.llm_calls == 1
+    assert result.image_observations['selected'] == 1
+    row = State(h.store).rows[0]
+    note = h.store.read(row['note_object']).decode()
+    images = yaml.safe_load(note.split('---', 2)[1])['article_images']
+    assert [(image['image_id'], image['after']) for image in images] == [('img-1', 'summary')]
+    assert note.count(image_block(images[0])) == 1
+    assert h.pipeline.run().llm_calls == 0
+
+
 def test_export_rejects_moved_or_unregistered_image(harness, tmp_path):
     h = harness
     select(h)

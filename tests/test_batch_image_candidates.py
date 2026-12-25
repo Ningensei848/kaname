@@ -52,6 +52,7 @@ def test_real_batch_wire_limits_selection_to_article_candidates(harness, count):
 
 @pytest.mark.parametrize('violation', ['unknown_id', 'duplicate_id', 'missing_key_point', None])
 def test_candidate_validation_inspection_save_and_single_billing(harness, violation):
+    rejected = violation in {'unknown_id', 'missing_key_point'}
     h = harness
     h.fetcher.pages['https://example.com/a'] = ('<article><p>Fixture diagrams</p>' + ''.join(
         f'<figure><img src="/{i}.png" alt="Diagram {i}"><figcaption>Fixture {i}</figcaption></figure>'
@@ -73,7 +74,7 @@ def test_candidate_validation_inspection_save_and_single_billing(harness, violat
     before, writes = dict(h.store.data), list(h.store.writes)
     outcome = inspect_batch(h.store, ledger['id'], sdk)['remote_outcomes'][0]
     assert h.store.data == before and h.store.writes == writes
-    if violation:
+    if rejected:
         assert outcome['error_type'] == 'ValueError'
         diagnostics = outcome['diagnostics']
         assert diagnostics['phase'] == 'compose' and diagnostics['code'] == 'invalid_image_selection'
@@ -85,16 +86,16 @@ def test_candidate_validation_inspection_save_and_single_billing(harness, violat
         assert outcome['error_type'] is None
     h.app.llm.max_calls_per_run = 0
     result = h.pipeline.run()
-    assert result.batch_saved == (0 if violation else 1)
-    assert result.batch_failed == (1 if violation else 0)
-    assert audit_state(h.store)['issues'] == ([{'code': 'no_success_rows'}] if violation else [])
-    assert len(h.store.list('state/receipts/')) == (0 if violation else 1)
+    assert result.batch_saved == (0 if rejected else 1)
+    assert result.batch_failed == (1 if rejected else 0)
+    assert audit_state(h.store)['issues'] == ([{'code': 'no_success_rows'}] if rejected else [])
+    assert len(h.store.list('state/receipts/')) == (0 if rejected else 1)
     assert h.pipeline.run().batch_saved == 0
     billing = [json.loads(h.store.read(n)) for n in h.store.list('runs/')
                if json.loads(h.store.read(n))['record_kind'] == 'batch_usage']
     assert len(billing) == 1 and billing[0]['llm_calls'] == 1
-    assert billing[0]['image_observations']['articles'] == (0 if violation else 1)
-    assert billing[0]['image_observations']['selected'] == (0 if violation else 4)
+    assert billing[0]['image_observations']['articles'] == (0 if rejected else 1)
+    assert billing[0]['image_observations']['selected'] == (0 if rejected else 4)
     assert len(sdk.created) == 1 and not h.sdk.calls
 
 
