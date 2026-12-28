@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "18c558e778a12c50eaeb95a67097d331099b14ca7b82ee3a523af3265d008aee",
+  "dataset_digest": "5164eecdcd2ae90e4272c342b75dd160848bc0b001b984f6ec486e25063a097e",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -1176,6 +1176,18 @@
       "sha256": "7bb93579b092067fb968684b658495ac05304abb52f645f91a155eda193978ba",
       "source_id": "apple-ml-research",
       "title": "音声基盤モデルにおける言語選択的次元を用いたコードスイッチングの検出"
+    },
+    {
+      "canonical_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "category": "cybersecurity",
+      "id": "2f4523f6319518e650867619d9463490b951afd22a61d0f0ad55a68c3912d246",
+      "llm_input_truncated": false,
+      "path": "notes/2f4523f6319518e650867619d9463490b951afd22a61d0f0ad55a68c3912d246.md",
+      "processed_at": "2026-12-28T02:12:07.971402+00:00",
+      "published": "2026-12-27",
+      "sha256": "6c6712666f3cbb36456ed59ab53658f044dd1affd58f0fa94ceb286f0a3bfe9a",
+      "source_id": "google-deepmind",
+      "title": "Geminiに対する専用の暗号解析保護策の導入"
     },
     {
       "canonical_url": "https://github.blog/security/application-security/ai-powered-fuzzing-with-the-github-security-lab-taskflow-agent/",
