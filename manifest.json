@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "5164eecdcd2ae90e4272c342b75dd160848bc0b001b984f6ec486e25063a097e",
+  "dataset_digest": "f6612ab8710dc9984b0ef62a593d7ec287774b26dead292b7a420afabdc6ca51",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -1826,6 +1826,18 @@
       "title": "AIモデルの拒否行動を小規模な重み編集で除去する手法「Sparbliteration」とトレーニングベース防御「Fool's Gold」の検証"
     },
     {
+      "canonical_url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+      "category": "software-development",
+      "id": "4f29a583f9f33a195654d6e60093ab5aa2a992da1faed7c7c34b71d47f48c8a4",
+      "llm_input_truncated": false,
+      "path": "notes/4f29a583f9f33a195654d6e60093ab5aa2a992da1faed7c7c34b71d47f48c8a4.md",
+      "processed_at": "2026-12-29T04:16:52.456887+00:00",
+      "published": "2026-12-28",
+      "sha256": "781930c1699acdc543056df236e641f4ff0c5b58a88129e15a1a9fa471889751",
+      "source_id": "meta-engineering",
+      "title": "Astryx：コミュニティと共に構築するデザインシステム"
+    },
+    {
       "canonical_url": "https://deepmind.google/blog/gemini-robotics-er-1-6/",
       "category": "ai-llm",
       "id": "4f2acd1f0e88b4eefa85d4010f018cf2166335fc9d99dd1ff02b14ac2f15b2d3",
@@ -3456,6 +3468,18 @@
       "sha256": "67fee285091c53942189415c7939b704576b959b5d40e882131ca6ad35d55e81",
       "source_id": "google-research",
       "title": "Google Research 2025年：大胆なブレークスルーとより大きなインパクト"
+    },
+    {
+      "canonical_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "category": "cloud",
+      "id": "8e54fd0e8d20bc98b904f133730657b83e96917ce766282386be408efddb0ab2",
+      "llm_input_truncated": true,
+      "path": "notes/8e54fd0e8d20bc98b904f133730657b83e96917ce766282386be408efddb0ab2.md",
+      "processed_at": "2026-12-29T04:16:39.594013+00:00",
+      "published": "2026-12-28",
+      "sha256": "a5e254f07e8da199720733fcdf181a5a71954dbd73c91656a3fab314cfb03629",
+      "source_id": "github-blog",
+      "title": "GitHubのDNSアーキテクチャ刷新：シンプルで耐障害性の高いスタックの構築"
     },
     {
       "canonical_url": "https://deepmind.google/blog/google-deepmind-supports-us-department-of-energy-on-genesis/",
