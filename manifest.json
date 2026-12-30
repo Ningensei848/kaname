@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "f6612ab8710dc9984b0ef62a593d7ec287774b26dead292b7a420afabdc6ca51",
+  "dataset_digest": "f516750a6cf3832ff4ae07a1c54a52b1407a866523fd44acf0313b72fa877e8e",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -5016,6 +5016,18 @@
       "sha256": "29a4a3130629c862bde2be7f844669b19066986a08217a43d54414407fa4afb6",
       "source_id": "meta-engineering",
       "title": "Oblivious HTTP（OHTTP）：Metaにおけるプライバシー保護の強化"
+    },
+    {
+      "canonical_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "category": "cybersecurity",
+      "id": "d1cd569d3cee06645fa85746853bdca8d73e36c865cb879a4c5092b50d29ccee",
+      "llm_input_truncated": true,
+      "path": "notes/d1cd569d3cee06645fa85746853bdca8d73e36c865cb879a4c5092b50d29ccee.md",
+      "processed_at": "2026-12-30T02:45:48.768876+00:00",
+      "published": "2026-12-29",
+      "sha256": "7e7a9ad2dd36cd60d174a61778f8ef3ff2fcb74b6f6284e11650af5a3a4c80be",
+      "source_id": "github-blog",
+      "title": "bcrypt共同作成者Niels Provos氏が語る、暗号化コードの歴史・ハッカソンの起源・AIエージェントとセキュリティの未来"
     },
     {
       "canonical_url": "https://deepmind.google/blog/securing-the-future-of-ai-agents/",
