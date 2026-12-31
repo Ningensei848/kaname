@@ -1,5 +1,5 @@
 {
-  "dataset_digest": "f516750a6cf3832ff4ae07a1c54a52b1407a866523fd44acf0313b72fa877e8e",
+  "dataset_digest": "005d5b529062d3c9f88906f502f499db473942a4025faa8c75abbaa91a9392fa",
   "notes": [
     {
       "canonical_url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
@@ -1464,6 +1464,18 @@
       "sha256": "a7f663be758879da6231b6a6d59303679cbf357440d77ac092cb0434d41d9e82",
       "source_id": "google-deepmind",
       "title": "インテリジェントな音声認識を実現する「Gemini 3.5 Transcribe」の発表"
+    },
+    {
+      "canonical_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "category": "software-development",
+      "id": "3bea7cafe1ac11cbe80384a9d94e6db8669a208b8931d9886a40b81cf7bd3733",
+      "llm_input_truncated": true,
+      "path": "notes/3bea7cafe1ac11cbe80384a9d94e6db8669a208b8931d9886a40b81cf7bd3733.md",
+      "processed_at": "2026-12-31T02:45:49.093606+00:00",
+      "published": "2026-12-30",
+      "sha256": "a7885b85272915a815c5206f1a6ce04a237ac9132684d9aff594f6ab0920f123",
+      "source_id": "github-blog",
+      "title": "コーディングエージェント、自動化、Gitの裏側：2026年GitHub Blogトップ記事まとめ"
     },
     {
       "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
